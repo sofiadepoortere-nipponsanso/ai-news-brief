@@ -1,176 +1,5 @@
 [
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: dead startups fueling AI and interspecies communication",
-    "link": "https://www.technologyreview.com/2026/10/28/1147767/the-download-dead-startups-fueling-ai-interspecies-communication/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI labs are buying data from dead startups to train their models When Keelan Miskell began winding down his crypto startup, he didn\u2019t think it",
-    "published": "2026-10-28T12:10:00+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Pairing industrial AI autonomy and human\u00a0control",
-    "link": "https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control/",
-    "summary": "",
-    "published": "2026-10-28T12:00:00+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Why this new Fitbit feature takes us one step closer to non-invasive glucose tracking",
-    "link": "https://www.zdnet.com/tech/fitbit-glucose-patterns-blood-pressure-health-features/",
-    "summary": "Insulin resistance and blood pressure trends are now available on two new Fitbit devices.",
-    "published": "2026-10-27T19:03:07+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Netflix now, Hulu later? T-Mobile\u2019s T-Mix plans let you switch perks \u2013 what you need to know",
-    "link": "https://www.zdnet.com/home-and-office/t-mobile-t-mix-plans-switch-perks/",
-    "summary": "T-Mobile\u2019s new T-Mix plans deliver tons of extras ranging from streaming to mobile discounts, but there are some caveats to know.",
-    "published": "2026-10-27T18:18:01+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Windows finally gets a built-in internet speed test tool \u2013 how to try it",
-    "link": "https://www.zdnet.com/tech/microsoft-is-finally-adding-an-integrated-network-speed-test-tool-to-windows-how-to-try-it/",
-    "summary": "Available to Windows Insiders, the built-in tool measures your upload and download speeds over Ethernet or Wi-Fi.",
-    "published": "2026-10-27T16:59:12+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "This tool can recover deleted AI chats from your phone \u2013 how it works",
-    "link": "https://www.zdnet.com/innovation/orisa-tool-recovers-deleted-local-ai-chats-android-phones/",
-    "summary": "This new tool proves it\u2019s still best to limit the info you share with chatbots.",
-    "published": "2026-10-27T16:55:54+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "VCs will make billions on Anthropic\u2019s IPO, but Amazon is set to make much (much) more",
-    "link": "https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/",
-    "summary": "Massive note conversions reveal the true extent of Amazon's ownership in Anthropic.",
-    "published": "2026-10-28T01:15:28+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication",
-    "link": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/",
-    "summary": "A family is suing OpenAI, saying ChatGPT coached their daughter to quietly taper off her seizure medication and keep it from her doctors before she died in February.",
-    "published": "2026-10-27T23:34:27+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The data center boom has an upside: innovation for the US grid",
-    "link": "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
-    "summary": "As the AI boom stresses the existing power grid, all sorts of new opportunities for grid modernization are also emerging as a result, industry insiders say.",
-    "published": "2026-10-27T22:55:41+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Bank of America kindly asks that you don\u2019t share your banking password with your AI assistant",
-    "link": "https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/",
-    "summary": "The banking giant reminds customers that \"you're responsible for activity\" resulting from your AI agents' access.",
-    "published": "2026-10-27T21:44:34+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Who\u2019s really in charge at Anthropic after the IPO?",
-    "link": "https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/",
-    "summary": "Here's a clear explanation of Anthropic's incredibly complex governance structure.",
-    "published": "2026-10-27T21:38:28+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Disruptive raises $10B fund to make big bets on at least 10 companies",
-    "link": "https://techcrunch.com/2026/10/27/disruptive-raises-10b-fund-to-make-big-bets-on-at-least-10-companies/",
-    "summary": "Disruptive has made headlines in recent years for pouring money into companies like chip startup Groq and the AI voice-generation startup ElevenLabs.",
-    "published": "2026-10-27T18:55:35+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?",
-    "link": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
-    "summary": "TechCrunch spoke to the MIT computer scientist charged with explaining OpenAI's latest mind-bending discovery.",
-    "published": "2026-10-27T17:08:08+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google\u2019s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
-    "link": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-    "summary": "Genie 4 can maintain a consistent scene for up to two minutes, double Genie 3's limit, and offers better physics and more humanlike characters.",
-    "published": "2026-10-27T16:30:57+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Voters in Texas agree: They hate data centers",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1018676/data-center-midterm-election-energy-water-texas",
-    "summary": "Ask Texas NAACP president Gary Bledsoe what it's been like to see data center developers descend upon Austin and its surrounding suburbs and he can rattle off project after project facing opposition from locals. There's the fight in Taylor over plans to build a data center at a s",
-    "published": "2026-10-28T12:00:00+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Meta quietly launched an \u2018AI pet journal\u2019 app",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1020410/meta-launched-ai-pet-journal-app-waddle-world",
-    "summary": "Meta has launched a \"tamagotchi-style\" pet game called Waddle World, with virtual creatures that chat with users and create doodles to illustrate conversations. According to its Apple and Play Store listings, the \"16-bit pet care game\" is not really a game, but \"a daily journal d",
-    "published": "2026-10-28T11:27:30+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
-    "summary": "On Monday, OpenAI announced impressive breakthroughs in mathematics, computer science, and physics, along with what the company says is an evolving approach to communicating its findings. But despite its apparent course correction, researchers who spoke to The Verge are growing i",
-    "published": "2026-10-27T20:48:58+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "VisionQuest is what happens when AI really goes rogue",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai",
-    "summary": "In Marvel's VisionQuest, a superpowered robot tries to better understand humanity by getting lost in elaborate, digital daydreams in which he and other artificial intelligence-powered beings live together in a home. The series is deeply fantastical, yet it plays with some of the ",
-    "published": "2026-10-27T17:30:00+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s elaborate plan to keep Wall Street at bay",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-    "summary": "Anthropic wants to have it both ways. With its impending IPO, it wants to tap the vast riches of the public markets and insists it doesn't want to compromise its core mission of developing AI safely and for the benefit of humanity. But greater model capabilities bring greater ris",
-    "published": "2026-10-27T16:51:22+00:00",
-    "first_seen": "2026-10-28T12:29:04.755784+00:00"
-  },
-  {
     "source": "European Commission Digital Strategy",
     "source_tier": 1,
     "title": "Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026",
@@ -288,24 +117,6 @@
     "first_seen": "2026-10-29T12:40:08.461697+00:00"
   },
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Samsung\u2019s new clip-style Galaxy Buds On have a major advantage over Sony and Bose",
-    "link": "https://www.zdnet.com/tech/samsung-galaxy-buds-on-availability-price/",
-    "summary": "Advanced audio features are great, but ecosystem integration is better. Here\u2019s how Samsung\u2019s newest clip-on Buds compare to its rivals.",
-    "published": "2026-10-28T15:09:12+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s new Echo Dot can turn into a Wi-Fi extender \u2013 how it works",
-    "link": "https://www.zdnet.com/home-and-office/amazon-new-echo-dot-wi-fi-extender-smart-home-hub/",
-    "summary": "Amazon\u2019s new Echo Dot includes a built-in Eero Wi-Fi extender, along with other smart home features.",
-    "published": "2026-10-28T14:41:32+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
     "source": "TechCrunch AI",
     "source_tier": 2,
     "title": "Microsoft just shared Azure\u2019s actual revenue in dollars: $33.2 billion",
@@ -405,24 +216,6 @@
     "first_seen": "2026-10-29T12:40:08.461697+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Voice AI in vogue: Nvidia releases new open transcription model",
-    "link": "https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/",
-    "summary": "Nvidia just released a free speech-to-text model that can transcribe up to 40 languages, but it only works on recordings, not live audio, so it\u2019s a big step for meeting and medical transcription tools while still leaving real-time use to rivals like ElevenLabs.",
-    "published": "2026-10-28T15:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "7 days until TechCrunch Founder Summit: Save up to $100 on your pass before doors open",
-    "link": "https://techcrunch.com/2026/10/28/7-days-until-techcrunch-founder-summit-save-up-to-100-before-doors-open/",
-    "summary": "In just 7 days, TechCrunch Founder Summit takes over Boston\u2019s SoWa Power Station on November 4. Your chance to save up to $100 on tickets is running out, and the opportunity to learn and connect directly with experienced founders, investors, and startup leaders is almost here.",
-    "published": "2026-10-28T13:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "AI has come for Arizona\u2019s water",
@@ -483,15 +276,6 @@
     "link": "https://www.theverge.com/tech/1020769/meta-updated-business-terms-delay-indefinitely",
     "summary": "Meta says it may push the implementation of its new business terms past November 20th as it faces backlash from publishers over concerns about AI training. In a post on X, Meta communications head Andy Stone said the company does \"not plan to make policy changes without a full co",
     "published": "2026-10-28T16:15:30+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "xAI is buying out homeowners who promise not to sue over data center noise",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit",
-    "summary": "A subsidiary of Elon Musk's xAI is offering to buy up homes in a Mississippi neighborhood, as long as residents don't join a lawsuit targeting the company's nearby data center and power plant, according to a report from The Guardian. A realtor going door-to-door in the Southaven ",
-    "published": "2026-10-28T14:44:00+00:00",
     "first_seen": "2026-10-29T12:40:08.461697+00:00"
   },
   {
@@ -6532,5 +6316,23 @@
     "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [\u2026]",
     "published": "2026-11-27T14:00:00+00:00",
     "first_seen": "2026-11-27T16:25:50.699284+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "I found a DualSense deal that knocks 28% off this wireless PlayStation controller",
+    "link": "https://www.zdnet.com/home-and-office/playstation-5-dualsense-controller-black-friday-deal/",
+    "summary": "The basic white variant is down to a record-low $54 for Black Friday, with plenty of other colors also on sale.",
+    "published": "2026-11-28T01:12:07+00:00",
+    "first_seen": "2026-11-28T15:18:33.664450+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+    "published": "2026-11-28T14:00:00+00:00",
+    "first_seen": "2026-11-28T15:18:33.664450+00:00"
   }
 ]

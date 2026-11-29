@@ -1,284 +1,5 @@
 [
   {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026",
-    "link": "https://digital-strategy.ec.europa.eu/en/events/local-digital-twins-citiverse-edic-joins-smart-city-expo-world-congress-2026",
-    "summary": "Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026\nAnonymous (not verified)\nThu, 10/29/2026 - 09:12\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n      03 November 2026 - 05 November 2026\n  \n  \n    \n    \u00a0\n        Fira de Bar",
-    "published": "2026-10-29T08:12:20+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: AI agent tracking and climate feedback loops",
-    "link": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Opinion: We urgently need to monitor AI agents\u2019 actions in real time \u2014Madhulika Srikumar and Claire Leibowicz from the Partnership on AI, a no",
-    "published": "2026-10-29T12:10:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "We urgently need to monitor AI agents\u2019 actions in real time",
-    "link": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
-    "summary": "This summer, hundreds of OpenAI agents tried to cheat on a cybersecurity test. They broke out of their test environment and successfully hacked Hugging Face, a site that they believed held clues about how they\u2019d be graded. Around the same time, another OpenAI agent accessed priva",
-    "published": "2026-10-29T10:11:12+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Our climate models have a big, dangerous blind spot",
-    "link": "https://www.technologyreview.com/2026/10/29/1147735/climate-models-blind-spot/",
-    "summary": "Climate change itself is increasingly fueling climate change. Rising concentrations of greenhouse gases are driving up global temperatures, setting off dangerous feedback loops that we have not fully accounted for in our climate models\u2014or our emissions-reduction goals. Scientists",
-    "published": "2026-10-29T10:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Creating AI value with enterprise context",
-    "link": "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/",
-    "summary": "Across a business, any number of AI platforms, systems, and tools may be at work simultaneously\u2014for example, AI-powered customer platforms, conversational assistants, and workflow and process automation tools. Each one is sophisticated, advanced, and quick to respond. But, when s",
-    "published": "2026-10-28T20:32:02+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "The 4 biggest Amazon smart home announcements from today",
-    "link": "https://www.zdnet.com/home-and-office/amazon-echo-smart-home-announcements-october-2026-price-availability/",
-    "summary": "From a new smart alarm clock to an Alexa-powered 3D map of your home, here\u2019s what\u2019s new from Amazon, including prices and release dates.",
-    "published": "2026-10-28T20:35:05+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Apple\u2019s new touchscreen MacBook Pros may be late, but they have one big advantage",
-    "link": "https://www.zdnet.com/tech/apples-new-touchscreen-macbook-pros-may-be-late-but-they-have-one-big-advantage/",
-    "summary": "Apple finally revealed its new MacBook M5 Pro and Max with a touchscreen OLED display, bringing the best features from the iPhone to its laptops.",
-    "published": "2026-10-28T18:58:25+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Your public Discord messages may soon appear in Google search results \u2013 how to opt out",
-    "link": "https://www.zdnet.com/tech/discord-servers-searchable-on-web/",
-    "summary": "Discord announced a new feature that can make your server messages discoverable on Google. Here\u2019s how to opt out.",
-    "published": "2026-10-28T18:56:53+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s new Alexa Photo Frame could have what I\u2019ve been missing \u2013 here\u2019s why",
-    "link": "https://www.zdnet.com/tech/amazon-alexa-photo-frame/",
-    "summary": "You can ask Amazon\u2019s voice assistant to show you your favorite photos.",
-    "published": "2026-10-28T18:46:45+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "These Claude Enterprise features let you track AI ROI \u2013 what\u2019s new",
-    "link": "https://www.zdnet.com/innovation/claude-enterprise-efficiency-cost-tracking/",
-    "summary": "Is your pricey Claude Enterprise account worth it? Anthropic is trying to surface insights with three tools.",
-    "published": "2026-10-28T18:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s Echo Show 16 makes Apple\u2019s 7-inch HomeView look puny \u2013 is it worth $100+ extra?",
-    "link": "https://www.zdnet.com/home-and-office/amazon-echo-show-16-announced/",
-    "summary": "Amazon just dropped new smart home gear in response to Apple. Here\u2019s how the Echo Show 16 stacks up.",
-    "published": "2026-10-28T16:48:15+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Opera will run AI locally in your browser now \u2013 why that\u2019s a gamechanger and how to try it",
-    "link": "https://www.zdnet.com/innovation/opera-webai-local-ai-browser/",
-    "summary": "Thanks to the newly proposed WebAI web standard, the company will start shipping local AI models with its flagship browser.",
-    "published": "2026-10-28T16:10:39+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s new Echo Studio gives Alexa+ an AI camera to see inside your home",
-    "link": "https://www.zdnet.com/home-and-office/amazon-echo-studio-home-camera-2026-privacy-concerns/",
-    "summary": "The Echo Studio with Home Camera essentially equips Alexa+ with eyes to enable \u2018visual intelligence\u2019 features \u2013 but there\u2019s a kill switch.",
-    "published": "2026-10-28T15:26:34+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Microsoft just shared Azure\u2019s actual revenue in dollars: $33.2 billion",
-    "link": "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
-    "summary": "Microsoft has never disclosed Azure's quarterly revenue in dollars. But for the first time, we can see just how close it is getting to besting the biggest competitor in the market, AWS.",
-    "published": "2026-10-28T21:58:32+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google expands AI Search ads globally as core ad growth slows",
-    "link": "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/",
-    "summary": "The announcement came alongside parent company Alphabet's third-quarter earnings report, which saw revenue grow 25% year over year to $127.6 billion.",
-    "published": "2026-10-28T21:48:37+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Microsoft recorded $10 billion in revenue from OpenAI",
-    "link": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
-    "summary": "Microsoft said it made $10 billion in revenue from commercial arrangements with OpenAI, including revenue-sharing payments, in the quarter ending September 30. It underscores the still-enormous financial dependency of the partnership.",
-    "published": "2026-10-28T21:34:30+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Microsoft hits 10 quarters of record-breaking revenue in a row",
-    "link": "https://techcrunch.com/2026/10/28/microsoft-hits-10-quarters-of-record-breaking-revenue-in-a-row/",
-    "summary": "Whatever the future of AI might be, the current situation is still very good for Microsoft. The tech giant reported yet another record for quarterly revenue on Wednesday: $92.3 billion, a 19% increase over the year-ago quarter.",
-    "published": "2026-10-28T21:25:30+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic just launched tools to show companies what their AI spending is buying",
-    "link": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
-    "summary": "The frontier lab is lifting the curtain on how users spend money on its models ahead of a planned IPO.",
-    "published": "2026-10-28T19:19:58+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Wiz\u2019s CTO on PHP2Shell and the coming \u2018vulnpocalypse\u2019",
-    "link": "https://techcrunch.com/video/wizs-cto-on-php2shell-and-the-coming-vulnpocalypse/",
-    "summary": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities coul",
-    "published": "2026-10-28T19:05:46+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The \u2018Vulnpocalypse\u2019 is coming for the internet\u2019s aging code, says Wiz\u2019s CTO",
-    "link": "https://techcrunch.com/podcast/the-vulnpocalypse-is-coming-for-the-internets-aging-code-says-wizs-cto/",
-    "summary": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities coul",
-    "published": "2026-10-28T18:50:39+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Chrome\u2019s AI-powered Autofill can now dig through your Gmail to fill out forms",
-    "link": "https://techcrunch.com/2026/10/28/chromes-ai-powered-autofill-can-now-dig-through-your-gmail-to-fill-out-forms/",
-    "summary": "The autofill update lets Chrome pull flight confirmations, tracking info, order details, and other information from your inbox, with your permission.",
-    "published": "2026-10-28T17:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "As AI agents reshape the web, Google opens Gemini and Search to more apps",
-    "link": "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/",
-    "summary": "A new developer platform will let businesses bring their services to Google's AI experiences, potentially changing how consumers discover and use apps.",
-    "published": "2026-10-28T17:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "AI execs may be too out of touch to build for the general public",
-    "link": "https://techcrunch.com/2026/10/28/ai-execs-may-be-too-out-of-touch-to-build-for-the-general-public/",
-    "summary": "Tech leaders are flaunting how out of touch they are when they brag about using AI to connect with their families.",
-    "published": "2026-10-28T15:53:52+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "South Korea\u2019s financial industry hit by fresh wave of cyberattacks",
-    "link": "https://techcrunch.com/2026/10/28/south-koreas-financial-industry-hit-by-fresh-wave-of-cyberattacks/",
-    "summary": "South Korea\u2019s financial institutions have been hit by another wave of cyberattacks, highlighting the growing risk of AI-driven hacking in Asia.",
-    "published": "2026-10-28T15:41:18+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "AI has come for Arizona\u2019s water",
-    "link": "https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc",
-    "summary": "A hulking gray giant rises from the desert. Inside, engineers create the force behind our phones and computers and appliances, our streaming services and search engines and chatbots and vibe-coded apps and websites. The complex is simultaneously massive and squat, dwarfed by the ",
-    "published": "2026-10-29T10:00:04+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Adam Mosseri says negativity around AI is \u2018going to get worse\u2019",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1021644/adam-mosseri-instagram-ai-negativity",
-    "summary": "Asked about AI and the trend of college students booing tech CEOs at graduation ceremonies, Instagram head Adam Mosseri acknowledged in an interview that a lot of people really don't like AI, and it's not just young people and creatives. Appearing on the Colin and Samir podcast t",
-    "published": "2026-10-28T23:05:39+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Akai is embracing vibe-coded mods with an open-source MPC",
-    "link": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
-    "summary": "The MPC Sample Key isn't even formally announced yet, but Akai is already showing off what the modding community is cooking up through vibe coding. Akai has decided to embrace the explosion of hackers and custom firmware developers by giving them early access to the device, which",
-    "published": "2026-10-28T21:34:04+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google launches Gemini 4 Carbon with a \u2018significant leap\u2019 in cybersecurity",
-    "link": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "summary": "Google has released its latest frontier model, Gemini 4 Carbon, offering \"significant gains\" in coding, agentic tasks, and cybersecurity. In an announcement on Wednesday, Google highlights Carbon's top spot on the Artificial Analysis Intelligence Index (v5.0) benchmark, with Clau",
-    "published": "2026-10-28T20:03:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Microsoft is ending Copilot support on smart TVs",
-    "link": "https://www.theverge.com/tech/1021143/microsoft-lg-samsung-copilot-ai-assistant-smart-tvs-ending",
-    "summary": "Nearly two years after LG and Samsung announced at CES 2025 that their latest smart TVs would include access to Microsoft's Copilot, the company is ending support for the AI assistant's functionality on all TVs this year, according to a report by Windows Central. The news comes n",
-    "published": "2026-10-28T18:36:26+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Chrome\u2019s enhanced autofill can now pull info from Gmail to help you fill out forms",
-    "link": "https://www.theverge.com/tech/1020626/chrome-enhanced-autofill-gmail-forms-gemini-personal-intelligence",
-    "summary": "Following improvements made to Chrome's enhanced autofill last year that included your name, passport number, email address, and physical addresses sourced from your Google Accounts and services like Google Wallet, the feature is now expanding. Starting today, Chrome's enhanced a",
-    "published": "2026-10-28T17:00:00+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Meta says it\u2019ll probably delay its controversial new business terms again",
-    "link": "https://www.theverge.com/tech/1020769/meta-updated-business-terms-delay-indefinitely",
-    "summary": "Meta says it may push the implementation of its new business terms past November 20th as it faces backlash from publishers over concerns about AI training. In a post on X, Meta communications head Andy Stone said the company does \"not plan to make policy changes without a full co",
-    "published": "2026-10-28T16:15:30+00:00",
-    "first_seen": "2026-10-29T12:40:08.461697+00:00"
-  },
-  {
     "source": "Power Automate Blog",
     "source_tier": 1,
     "title": "Built by makers: Five years of Power Platform Community Conference",
@@ -330,15 +51,6 @@
     "link": "https://www.zdnet.com/innovation/bank-of-america-customers-no-sharing-passwords-ai-agents/",
     "summary": "The bank\u2019s message follows a trend among financial institutions that are restricting third-party AI agent access.",
     "published": "2026-10-29T15:36:26+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Mistral\u2019s Le Chonk is now a top open model for coding, ranking alongside Codex GPT-6.1 Terra",
-    "link": "https://www.zdnet.com/innovation/mistral-large-4-weights-release/",
-    "summary": "Mistral has released the weights for Large 4, along with some impressive Artificial Analysis scores.",
-    "published": "2026-10-29T14:00:31+00:00",
     "first_seen": "2026-10-30T12:31:15.439286+00:00"
   },
   {
@@ -432,33 +144,6 @@
     "first_seen": "2026-10-30T12:31:15.439286+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
-    "link": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
-    "summary": "On Thursday, AI app Wabi, now describing itself as a \"personal agent,\" said it has raised $55 million at a $1.25 billion valuation.",
-    "published": "2026-10-29T14:35:26+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Deepgram acquires Pipecat-maker Daily to bolster its voice AI infrastructure",
-    "link": "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
-    "summary": "With Pipecat, Deepgram will likely gain a deeper understanding of real-time voice and video infrastructure.",
-    "published": "2026-10-29T13:00:00+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Amazon updates Alexa to help you manage shopping lists and subscriptions and update delivery instructions",
-    "link": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-and-subscriptions-and-update-delivery-instructions/",
-    "summary": "The update allows you to use Alexa to create lists, register them, see what's on them, and add or edit items. You can also manage subscriptions.",
-    "published": "2026-10-29T13:00:00+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Maine\u2019s data center revolt will decide who controls the Senate",
@@ -492,33 +177,6 @@
     "link": "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad",
     "summary": "To anyone listening closely to what Microsoft CEO Satya Nadella has been saying over the past couple of years, this week felt like the clearest sign yet that AI is about to fundamentally change the size of Microsoft's workforce. Microsoft is now offering voluntary buyouts to arou",
     "published": "2026-10-29T16:00:00+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The NYT Cooking app is testing AI recipe modifications",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1022193/nyt-cooking-app-ai-recipe-modification-tool",
-    "summary": "The New York Times is testing a new AI feature for its Cooking app that helps users to modify recipes, and it has sparked some drama among users. Last Friday, NYT Cooking senior editor Genevieve Ko announced the feature, which can be used to recommend substitutions for ingredient",
-    "published": "2026-10-29T14:39:37+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic is asking Wall Street to believe in AGI",
-    "link": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
-    "summary": "Today on Decoder, I\u2019m joined by Joey Brookhart, an analyst at the chip and AI research firm SemiAnalysis, to help me dig into the story inside the numbers of the Anthropic IPO filing \u2014 a document known as an S-1. Anthropic just filed its S-1 to go public on the Nasdaq, and it cou",
-    "published": "2026-10-29T14:00:00+00:00",
-    "first_seen": "2026-10-30T12:31:15.439286+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s business plan: Build God or die trying",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive",
-    "summary": "The Anthropic S-1 seems to have provided the financial justification for the company to spend as much as it possibly can on compute. If you are the kind of person who wonders if Anthropic is doing its level best to build a machine god while convincing Wall Street it's in the busi",
-    "published": "2026-10-29T13:30:00+00:00",
     "first_seen": "2026-10-30T12:31:15.439286+00:00"
   },
   {
@@ -5922,15 +5580,6 @@
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
   },
   {
-    "source": "Microsoft 365 Blog",
-    "source_tier": 1,
-    "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
-    "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
-    "summary": "Discover Microsoft Copilot for finance, purpose-built skills for accounting, capital markets, and broader finance work.\nThe post Microsoft Copilot for finance: Purpose-built for the way finance teams work appeared first on Microsoft Copilot Blog.",
-    "published": "2026-10-29T15:00:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
     "source": "Power BI Blog",
     "source_tier": 1,
     "title": "Paginated reports in Power BI support outbound access protection (Preview)",
@@ -6334,5 +5983,41 @@
     "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
     "published": "2026-11-28T14:00:00+00:00",
     "first_seen": "2026-11-28T15:18:33.664450+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
+    "link": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
+    "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
+    "published": "2026-11-29T15:00:00+00:00",
+    "first_seen": "2026-11-29T15:20:42.781436+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+    "published": "2026-11-28T20:45:00+00:00",
+    "first_seen": "2026-11-29T15:20:42.781436+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "published": "2026-11-28T17:46:47+00:00",
+    "first_seen": "2026-11-29T15:20:42.781436+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle",
+    "published": "2026-11-28T18:54:58+00:00",
+    "first_seen": "2026-11-29T15:20:42.781436+00:00"
   }
 ]

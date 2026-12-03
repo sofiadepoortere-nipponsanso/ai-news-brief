@@ -54,24 +54,6 @@
     "first_seen": "2026-11-02T15:18:41.125062+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI might rebrand its data centers as \u2018AI compute campuses\u2019",
-    "link": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-    "summary": "Data centers are deeply unpopular. But what if we called them something else?",
-    "published": "2026-11-01T21:55:23+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "AI can make tech CEOs\u2019 lives easier. What about everyone else?",
-    "link": "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
-    "summary": "On Equity, we discuss why tech CEO statements can seem so tone deaf.",
-    "published": "2026-11-01T20:57:58+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
     "source": "European Commission Digital Strategy",
     "source_tier": 1,
     "title": "Web Summit 2026",
@@ -285,15 +267,6 @@
     "link": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
     "summary": "Musk recently referred to Grok Bot as having \"the fastest growth of a product that I've ever seen in my life.\"",
     "published": "2026-11-02T16:23:21+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Data centers are now a midterm issue, even in Brooklyn",
-    "link": "https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/",
-    "summary": "At a Brooklyn midterm party five days before Election Day, every conversation, from a council member\u2019s fireside chat to a debate about the Democratic Party, kept circling back to AI and data centers.",
-    "published": "2026-11-01T02:22:10+00:00",
     "first_seen": "2026-11-03T13:55:12.209437+00:00"
   },
   {
@@ -6145,5 +6118,248 @@
     "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hi",
     "published": "2026-11-30T19:14:07+00:00",
     "first_seen": "2026-12-02T01:49:39.741237+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "EU ban on AI \u2018nudification' apps starts to apply",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "summary": "EU ban on AI \u2018nudification' apps starts to apply\nAnonymous (not verified)\nWed, 12/02/2026 - 09:58\n\n\n\n  \n        \n              \n                                Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually ex",
+    "published": "2026-12-02T08:58:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+    "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material\nAnonymous (not verified)\nWed, 12/02/2026 - 02:00\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n   ",
+    "published": "2026-12-02T01:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "How renewables can work together for cheaper power",
+    "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+    "summary": "A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly, Thelma and Louise, and\u2014of course\u2014wind and solar power. Famously, the sun doesn\u2019t always shine and the wind doesn\u2019t always blow, so these k",
+    "published": "2026-12-02T17:01:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals",
+    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia\u2019s chips were being diverted to ",
+    "published": "2026-12-02T13:10:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+    "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
+    "published": "2026-12-02T10:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "AI isn\u2019t killing entry-level jobs \u2013 it\u2019s changing what employers want",
+    "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
+    "summary": "Employers are looking for a specific skill in human workers, and it\u2019s not something AI can replicate.",
+    "published": "2026-12-02T20:52:30+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Android\u2019s best security feature just got a big update \u2013 how to get it",
+    "link": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
+    "summary": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here\u2019s what\u2019s new.",
+    "published": "2026-12-02T17:49:05+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now \u2013 here\u2019s how",
+    "link": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+    "summary": "A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here\u2019s how they work.",
+    "published": "2026-12-02T17:38:56+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "The iPhone Duo is outselling better foldables from Samsung \u2013 but why?",
+    "link": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
+    "summary": "Reports say Apple\u2019s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
+    "published": "2026-12-02T17:35:50+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Proton\u2019s new free password manager lets small businesses share logins \u2013 easily and securely",
+    "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
+    "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message \u2013 for free.",
+    "published": "2026-12-02T11:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "published": "2026-12-03T02:10:36+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "published": "2026-12-02T20:46:53+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "published": "2026-12-02T19:29:16+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "published": "2026-12-02T17:02:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "published": "2026-12-02T16:55:23+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "published": "2026-12-02T16:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "published": "2026-12-02T14:35:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+    "published": "2026-12-02T14:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "published": "2026-12-02T13:01:50+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Motional goes driverless in Las Vegas",
+    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "published": "2026-12-02T13:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+    "published": "2026-12-02T13:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to an",
+    "published": "2026-12-02T19:01:43+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled",
+    "published": "2026-12-02T16:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Ent",
+    "published": "2026-12-02T14:30:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites a",
+    "published": "2026-12-02T12:27:57+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Will Congress hunt Jensen Huang for sport?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvi",
+    "published": "2026-12-02T12:00:00+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
+    "published": "2026-12-01T22:15:33+00:00",
+    "first_seen": "2026-12-03T06:45:29.748581+00:00"
   }
 ]

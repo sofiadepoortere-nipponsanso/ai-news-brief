@@ -1,302 +1,5 @@
 [
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Stop counting tokens, start counting what ships",
-    "link": "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/",
-    "summary": "When a developer gives an AI agent a coding task, the agent does more than answer once. It plans, generates code, runs tests, and repeats the process to correct errors. A single task can use 10 to 50 times more tokens than a basic chat prompt. The more useful the agent becomes, t",
-    "published": "2026-11-02T13:10:32+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: the agentic web arrives and the drive for safer roads",
-    "link": "https://www.technologyreview.com/2026/11/02/1147889/the-download-agentic-web-arrives-eliminating-traffic-deaths/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The agentic web is here In 2001, a decade after inventing the World Wide Web, Tim Berners-Lee articulated a new vision: an internet navigated ",
-    "published": "2026-11-02T13:10:00+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The agentic web is here",
-    "link": "https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/",
-    "summary": "In 2001, a decade after he invented the World Wide Web, Tim Berners-Lee articulated a new vision. Together with two colleagues, he published an article in the magazine Scientific American in which he outlined what he called the \u201cSemantic Web\u201d: an internet designed to be navigated",
-    "published": "2026-11-02T09:35:19+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition",
-    "link": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
-    "summary": "Two startups tackling the data center water problem are joining forces in a $16 million deal.",
-    "published": "2026-11-02T15:00:00+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "2 days till TechCrunch Founder Summit: Boston founders don\u2019t need a Silicon Valley address to build something big",
-    "link": "https://techcrunch.com/2026/11/02/2-days-till-techcrunch-founder-summit-boston-founders-dont-need-a-silicon-valley-address-to-build-something-big/",
-    "summary": "TechCrunch Founder Summit happens on November 4 in Boston for a founder-focused agenda and impactful connections. Save up to $100 or get discounts with group passes.",
-    "published": "2026-11-02T14:00:00+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI is finally merging ChatGPT\u2019s chat and Work tabs",
-    "link": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/",
-    "summary": "OpenAI said that ChatGPT and Codex will draw usage from the same allocation pool after this change.",
-    "published": "2026-11-02T13:57:53+00:00",
-    "first_seen": "2026-11-02T15:18:41.125062+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Web Summit 2026",
-    "link": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
-    "summary": "Web Summit 2026\nAnonymous (not verified)\nTue, 11/03/2026 - 11:13\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n      10 November 2026 - 12 November 2026\n  \n  \n  \n\n                DG Connect will be at Web Summit in Lisbon from 10 to 12 November.\n\n  \n",
-    "published": "2026-11-03T10:13:35+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: controlling AI agents and \u201cSuper Intelligence\u201d loyalty tests",
-    "link": "https://www.technologyreview.com/2026/11/03/1147940/the-download-controlling-ai-agents-trump-super-intelligence/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How \u201creverse game theory\u201d could keep AI agents in check A new approach known as \u201creverse game theory\u201d aims to control powerful AI models by de",
-    "published": "2026-11-03T13:10:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "How \u201creverse game theory\u201d could keep AI agents in check",
-    "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-    "summary": "A new approach known as \u201creverse game theory\u201d aims to control powerful AI models by designing systems that incentivize them to stick to the rules. As AI models become more capable, safety researchers are scrambling to ensure they are \u201caligned\u201d with human desires\u2014to make sure, in ",
-    "published": "2026-11-03T10:43:41+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Here\u2019s who is falling in line for Trump\u2019s \u201cSuper Intelligence\u201d loyalty test",
-    "link": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At the end of September, President Trump signed an executive order that contained just one directive, ordering government agencies to rebrand ",
-    "published": "2026-11-03T04:18:47+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Raising the quality of insights in agentic analytics",
-    "link": "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
-    "summary": "In just a few years, generative AI has changed the face of enterprise analytics, notably by making analytics accessible to users across the organization. Agentic AI promises to do even more, by automating entire workflows and taking actions based on agent insights. But there is a",
-    "published": "2026-11-02T17:00:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Is Claude Code truly faster with message threads? I did the math on my logs",
-    "link": "https://www.zdnet.com/innovation/claude-code-message-threads-speed-test/",
-    "summary": "Claude Code\u2019s update could save you time during demanding, hours-long coding sessions at no extra cost. But by how much? Here\u2019s my real-world result.",
-    "published": "2026-11-03T07:28:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "I tested the RedMagic 12 Pro \u2013 and it\u2019s the fastest Android I\u2019ve ever seen",
-    "link": "https://www.zdnet.com/tech/the-redmagic-12-pro-is-an-elite-phone-with-one-glaring-issue/",
-    "summary": "If it\u2019s possible to release a flagship phone while at the same time making it appear more like a midrange phone, Red Magic has found a way.",
-    "published": "2026-11-03T12:00:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "OpenAI will merge ChatGPT\u2019s chat and work tabs \u2013 here\u2019s when, and what to expect",
-    "link": "https://www.zdnet.com/innovation/openai-merge-chatgpt-chat-work-tabs/",
-    "summary": "On the heels of Anthropic\u2019s similar move, the change will be tested among select users before being rolled out.",
-    "published": "2026-11-02T18:01:55+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "50 AI agents tried to build a thriving Minecraft civilization \u2013 it didn\u2019t end well",
-    "link": "https://www.zdnet.com/innovation/y-combinator-ai-agents-minecraft-experiment-behavior/",
-    "summary": "It turns out even bots can\u2019t escape bureaucracy.",
-    "published": "2026-11-02T16:30:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Athenahealth patients can ask Claude about their medical records now",
-    "link": "https://www.zdnet.com/health/athenahealth-claude-ai-medical-partnership/",
-    "summary": "The partnership could provide one of the nation\u2019s largest AI companies with a bevy of personal medical data.",
-    "published": "2026-11-02T17:30:47+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Don\u2019t want a touchscreen? All premium MacBook Pros could have one soon, reports say",
-    "link": "https://www.zdnet.com/tech/all-premium-macbook-pros-touchscreens-2027/",
-    "summary": "New reports indicate the touchscreens are to become the standard on premium MacBook Pros.",
-    "published": "2026-11-02T17:23:24+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Firefox\u2019s new Mini Window is every multitasker\u2019s dream \u2013 Chrome can\u2019t do this",
-    "link": "https://www.zdnet.com/home-and-office/firefox-mini-window-browser-feature/",
-    "summary": "The open-source browser\u2019s newest feature lets you pop out a page \u2013 or part of a page \u2013 into its own mini window. See why this is incredibly cool.",
-    "published": "2026-11-02T17:15:17+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Samsung\u2019s Privacy Display may be coming to more Galaxy phones \u2013 what we know",
-    "link": "https://www.zdnet.com/tech/samsung-privacy-display-galaxy-s27-pro-ultra/",
-    "summary": "Privacy Display on the Galaxy S26 Ultra was a big hit in our hands-on. Now, we may see it roll out to more Galaxy phones.",
-    "published": "2026-11-02T16:52:54+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Apple\u2019s HomeView may double as security camera \u2013 watch out Ring, Nest, and Wyze",
-    "link": "https://www.zdnet.com/home-and-office/apple-homeview-indoor-security-camera/",
-    "summary": "HomeView settings reveal potential video recording and streaming options alongside privacy features.",
-    "published": "2026-11-02T16:35:32+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Apple Watch\u2019s AI features for rewinding and recapping conversations begin beta testing",
-    "link": "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
-    "summary": "Now in beta: Apple's new Audio Intelligence features can help you remember what someone said or take notes on conversations.",
-    "published": "2026-11-03T07:20:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google takes Dreambeans to India in bid to bring AI-generated personal stories to the masses",
-    "link": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/",
-    "summary": "Google's Dreambeans, its latest AI experiment, now supports 13 Indian languages.",
-    "published": "2026-11-03T03:30:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Apple may try to increase revenue by doing\u2026something with third-party AI apps",
-    "link": "https://techcrunch.com/2026/11/02/apple-may-try-to-increase-revenue-by-doing-something-with-third-party-ai-apps/",
-    "summary": "Apple hinted at ways that it could spur revenue through third-party \"opportunities\" during its Monday night earnings call.",
-    "published": "2026-11-03T01:49:52+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Y Combinator\u2019s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
-    "link": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
-    "summary": "Y Combinator Garry Tan has jokingly admitted that he's suffered from \"cyber psychosis\u201d and barely sleeps sometimes because he\u2019s so excited to be working with his AI agents. On a new episode of Walter Isaacson\u2019s podcast,\u00a0The Builders, Tan put a price tag on his passion.",
-    "published": "2026-11-03T00:35:52+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Trajectory raises $45M to make AI model training accessible to nontechnical experts",
-    "link": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/",
-    "summary": "The one-year-old startup is now valued at $300 million.",
-    "published": "2026-11-02T23:13:53+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic warns that it\u2019s very close to RSI capability, aka self-building AI",
-    "link": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-    "summary": "RSI is the point at which AI grows so good at training itself that it spawns a dramatic acceleration of AI capabilities. To the AI doomers, RSI represents the cataclysm from which there is no return.",
-    "published": "2026-11-02T22:14:50+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Web host Squarespace lays off 19% of its employees",
-    "link": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/",
-    "summary": "The website builder said that the job losses are part of a broader restructuring of its organization.",
-    "published": "2026-11-02T19:25:59+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-    "link": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-    "summary": "The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet\u2019s copyrighted content and unlawfully distributing it to its own customers, like Anthropic and Perplexity.",
-    "published": "2026-11-02T19:19:17+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "42AI comes out of stealth with $62.5M and a world model that can \u2018predict human behavior\u2019",
-    "link": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-    "summary": "Here's a question straight out of sci-fi: What if AI could predict what you were going to do before you decided to, even in a completely new situation?",
-    "published": "2026-11-02T16:30:00+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Elon Musk throttles Grok Bot limits due to \u2018unsustainably high\u2019 costs",
-    "link": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
-    "summary": "Musk recently referred to Grok Bot as having \"the fastest growth of a product that I've ever seen in my life.\"",
-    "published": "2026-11-02T16:23:21+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic clamps down on Claude\u2019s AI video game clones",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
-    "summary": "Anthropic has updated Claude Code's system prompt to prevent the AI tool from being used to re-create existing video games, as reported by Tom's Hardware. Retro gaming is currently being overrun with AI-made decompilations, recompilations, and ports, but while Anthropic will stil",
-    "published": "2026-11-02T18:56:02+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI pitches data center power plants as a way to protect nearby areas",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-    "summary": "In an announcement on Monday, OpenAI says it will pilot its \"Grid Protectors Program\" at an upcoming data center in Effingham County, Georgia, where the company promises to free up to 1,000 megawatts of power during extreme weather or emergencies, enough to power air conditioners",
-    "published": "2026-11-02T18:01:30+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The New York Times sues Brave web browser for AI scraping and bypassing paywalls",
-    "link": "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-    "summary": "The New York Times and a group of other publications have filed lawsuits against the company that makes the Brave web browser over alleged unlawful scraping to train AI and also letting users bypass their paywalls, as reported by Reuters. According to a complaint filed by the New",
-    "published": "2026-11-02T17:51:19+00:00",
-    "first_seen": "2026-11-03T13:55:12.209437+00:00"
-  },
-  {
     "source": "European Commission Digital Strategy",
     "source_tier": 1,
     "title": "Independent study on the impact of age assurance on fundamental rights and costs for businesses",
@@ -312,15 +15,6 @@
     "link": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
     "summary": "Call for evidence on advertising repositories\nAnonymous (not verified)\nWed, 11/04/2026 - 11:10\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n      Opening: 04 November 2026\n    \n    \n      \u00a0\n      Closing: 02 December 2026\n    \n  \n  \n\n               ",
     "published": "2026-11-04T10:10:00+00:00",
-    "first_seen": "2026-11-04T14:07:02.076140+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Call for proposals: EU AI Media Platform \u2013 Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-    "link": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-    "summary": "Call for proposals: EU AI Media Platform \u2013 Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI\nAnonymous (not verified)\nTue, 11/03/2026 - 11:49\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n    ",
-    "published": "2026-11-03T10:49:00+00:00",
     "first_seen": "2026-11-04T14:07:02.076140+00:00"
   },
   {
@@ -414,15 +108,6 @@
     "first_seen": "2026-11-04T14:07:02.076140+00:00"
   },
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "This clever banking scam keeps phishing by faking its own demise \u2013 how it works",
-    "link": "https://www.zdnet.com/tech/bank-phishing-scam-kela/",
-    "summary": "You won\u2019t see the \u2018suspended\u2019 sign because it\u2019s not meant for you.",
-    "published": "2026-11-03T14:15:36+00:00",
-    "first_seen": "2026-11-04T14:07:02.076140+00:00"
-  },
-  {
     "source": "TechCrunch AI",
     "source_tier": 2,
     "title": "TechCrunch Founder Summit 2026: Doors open at 9 a.m. ET in Boston",
@@ -510,24 +195,6 @@
     "link": "https://techcrunch.com/2026/11/03/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up/",
     "summary": "Apple's new App Store rules will require 18+ ratings for dating apps and AI companions that offer sexual or romantic content.",
     "published": "2026-11-03T15:38:27+00:00",
-    "first_seen": "2026-11-04T14:07:02.076140+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The TechCrunch Founder Summit agenda is only half the reason to be in Boston on November 4",
-    "link": "https://techcrunch.com/2026/11/03/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4/",
-    "summary": "On November 4, TechCrunch Founder Summit 2026 brings founders and VCs to Boston's SoWa Power Station for practical insights and connections. Register before prices increase at the door.",
-    "published": "2026-11-03T14:30:00+00:00",
-    "first_seen": "2026-11-04T14:07:02.076140+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Tomorrow: TechCrunch Founder Summit takes over Boston and when pass rates increase",
-    "link": "https://techcrunch.com/2026/11/03/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase/",
-    "summary": "Secure your TechCrunch Founder Summit pass savings before prices increase tomorrow at 9 a.m. ET. Save up to $100 on your pass, and get a second for free.",
-    "published": "2026-11-03T14:00:00+00:00",
     "first_seen": "2026-11-04T14:07:02.076140+00:00"
   },
   {
@@ -3897,15 +3564,6 @@
     "first_seen": "2026-11-18T15:25:59.617976+00:00"
   },
   {
-    "source": "Import AI",
-    "source_tier": 3,
-    "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-    "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-    "summary": "What do LLMs think about vision models?",
-    "published": "2026-11-02T14:30:54+00:00",
-    "first_seen": "2026-11-18T15:25:59.617976+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
@@ -6361,5 +6019,302 @@
     "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
     "published": "2026-12-01T22:15:33+00:00",
     "first_seen": "2026-12-03T06:45:29.748581+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "Call for evidence on the Digital Services Act evaluation",
+    "link": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+    "summary": "Call for evidence on the Digital Services Act evaluation\nAnonymous (not verified)\nFri, 12/04/2026 - 09:13\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n      Opening: 04 December 2026\n    \n    \n      \u00a0\n      Closing: 22 January 2027\n    \n  \n  \n\n     ",
+    "published": "2026-12-04T08:13:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region",
+    "published": "2026-12-04T13:10:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a simil",
+    "published": "2026-12-04T10:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can",
+    "published": "2026-12-04T10:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Rethinking governance for AI at scale",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
+    "published": "2026-12-03T14:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Building for two complementary modes of AI work",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
+    "published": "2026-12-03T14:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: A renewables power couple and encryption alarm bells",
+    "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s stre",
+    "published": "2026-12-03T13:10:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "The GTA VI Infinite Money Glitch is real \u2013 but likely not for long",
+    "link": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
+    "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here\u2019s how it works.",
+    "published": "2026-12-03T21:02:21+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows \u2013 try it for yourself",
+    "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+    "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here\u2019s how to have GPTZero\u2019s Chrome tool scan content as you scroll.",
+    "published": "2026-12-03T17:46:26+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "I tried 3 popular Linux tiling window managers \u2013 and found one anyone can use",
+    "link": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
+    "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here\u2019s why.",
+    "published": "2026-12-03T14:59:42+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Apple\u2019s iPhone App of the Year turned my phone into a retro camera \u2013 and it\u2019s delightful",
+    "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
+    "summary": "I spoke with the developers behind Apple\u2019s winning iPhone and Mac apps and tried them myself. Here\u2019s why they won, plus all 17 winners.",
+    "published": "2026-12-03T14:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "published": "2026-12-04T13:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "published": "2026-12-04T00:35:52+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "published": "2026-12-04T00:14:12+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "published": "2026-12-03T22:22:38+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "The most important indicator in AI hasn\u2019t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "published": "2026-12-03T19:59:55+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "published": "2026-12-03T19:52:11+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "published": "2026-12-03T17:36:34+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "published": "2026-12-03T16:40:08+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "published": "2026-12-03T16:27:49+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "published": "2026-12-03T15:48:02+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
+    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "published": "2026-12-03T15:17:42+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "published": "2026-12-03T14:20:33+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their inform",
+    "published": "2026-12-04T13:57:34+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real wor",
+    "published": "2026-12-04T12:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Silicon Valley, is this your king?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I ",
+    "published": "2026-12-03T23:15:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing \u2026 it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of so",
+    "published": "2026-12-03T22:59:14+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action",
+    "published": "2026-12-03T20:22:46+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that stu",
+    "published": "2026-12-03T18:00:00+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "My AI shopping agent failed me on Black Friday",
+    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailer",
+    "published": "2026-12-03T17:42:52+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "LinkedIn still has a ton of AI posts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility",
+    "published": "2026-12-03T17:30:05+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing t",
+    "published": "2026-12-03T16:24:27+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to",
+    "published": "2026-12-03T15:16:24+00:00",
+    "first_seen": "2026-12-04T14:34:55.673734+00:00"
   }
 ]

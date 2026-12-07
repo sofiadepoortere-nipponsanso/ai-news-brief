@@ -1,299 +1,11 @@
 [
   {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Commission preliminarily finds TikTok\u2019s \u2018For You\u2019 feed in breach of Digital Services Act for harmful \u2018rabbit holes\u2019 effect",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
-    "summary": "Commission preliminarily finds TikTok\u2019s \u2018For You\u2019 feed in breach of Digital Services Act for harmful \u2018rabbit holes\u2019 effect\nAnonymous (not verified)\nFri, 11/06/2026 - 12:09\n\n\n\n  \n        \n              \n                                    The European Commission has preliminarily ",
-    "published": "2026-11-06T11:09:12+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Power BI reports support OAP exceptions for semantic models in separate workspaces (Preview)",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-reports-support-OAP-exceptions-for-semantic-models-in/ba-p/5377907",
-    "summary": "Workspace outbound access protection (OAP) helps you control where data in a Microsoft Fabric workspace can flow. The initial preview for Power BI reports, launched in June, required a report in an OAP-protected workspace to use a semantic model in that same workspace. Customer f",
-    "published": "2026-11-05T22:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Power Query Corner: Finding and connecting to data in the new experience (Preview)",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Finding-and-connecting-to-data-in-the-new/ba-p/5382053",
-    "summary": "About this series\nThis is the first in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what\u2019s changing, why it matters, and how you can put it to work. Getting data doesn",
-    "published": "2026-11-05T17:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: a humanoid cleans house and Samsung builds for the AI boom",
-    "link": "https://www.technologyreview.com/2026/11/06/1148154/the-download-humanoid-robot-cleaner-samsung-ai-chip-boom/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. I watched a humanoid robot clean my apartment. It felt like a taste of the future. \u2014Grace Huckins When I saw an X post about a new humanoid-ro",
-    "published": "2026-11-06T13:10:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-    "link": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
-    "summary": "I\u2019m not the sort of person who typically pays for a house cleaner. I\u2019m too frugal, and I kind of enjoy putting on a podcast and going to town on my tub with a Magic Eraser. But when I saw an X post about a new humanoid-robot cleaning service in San Francisco, I immediately signed",
-    "published": "2026-11-06T10:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "HR thinks you can learn AI skills \u2013 so why is your company hiring elsewhere?",
-    "link": "https://www.zdnet.com/innovation/ai-hiring-vs-reskilling-careerminds-research/",
-    "summary": "Over 90% of HR professionals say they believe employees can learn AI roles \u2013 but half of companies still hire outside for those positions, according to a new report.",
-    "published": "2026-11-05T18:44:47+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "6 default Pixel 11 settings I changed that made a big difference \u2013 and why",
-    "link": "https://www.zdnet.com/tech/pixel-11-settings-to-change/",
-    "summary": "If you\u2019re a new Pixel 11 user, here are six things I recommend changing right away to get the most from your phone.",
-    "published": "2026-11-05T18:18:16+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Claude\u2019s new Personal Finance tool aims to help analyze your spending \u2013 read-only, of course",
-    "link": "https://www.zdnet.com/innovation/personal-finance-claude-anthropic/",
-    "summary": "Anthropic has released what appears to be its answer to ChatGPT Finances.",
-    "published": "2026-11-05T18:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "3 ways Bluetooth 7 upgrades your devices beyond lossless audio",
-    "link": "https://www.zdnet.com/tech/bluetooth-7-features-headphones-smart-home-lossless-audio/",
-    "summary": "Bluetooth 7 could make your smart home devices easier to set up, for one. Here\u2019s what we know about the new core specification.",
-    "published": "2026-11-05T17:46:35+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "The Siri AI waitlist is gone in iOS 27: How to try the beta today",
-    "link": "https://www.zdnet.com/business/siri-ai-beta-waitlist-ends-ios-27/",
-    "summary": "The wait is over for trying Siri AI on iOS 27. Here\u2019s what you need to know to get started.",
-    "published": "2026-11-05T16:08:49+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Underdog shows off a 32MB speech model in new demo",
-    "link": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
-    "summary": "Despite its small size, Underdog's new model can generate both speech and music.",
-    "published": "2026-11-06T13:02:16+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Physicl raises $10M to make the digital world real enough for robots",
-    "link": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
-    "summary": "Physicl is trying to solve the sim-to-real gap with a pipeline originally built to market goods online.",
-    "published": "2026-11-06T13:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M",
-    "link": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
-    "summary": "Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.",
-    "published": "2026-11-06T06:28:32+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Airbnb says it\u2019s launching an AI travel agent in the first half of 2027",
-    "link": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-    "summary": "Airbnb says its upcoming AI agent will help travelers plan trips, compare options, manage bookings, and get assistance throughout their stay.",
-    "published": "2026-11-05T22:40:55+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta says US users can now video chat with their Muse AI avatar",
-    "link": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-    "summary": "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to life.",
-    "published": "2026-11-05T19:48:28+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta warns that election backlash against data centers could make AI expansion harder",
-    "link": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/",
-    "summary": "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive infrastructure projects.",
-    "published": "2026-11-05T19:12:39+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI released a new cybersecurity model. Is that enough?",
-    "link": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-    "summary": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure.",
-    "published": "2026-11-05T19:06:12+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
-    "link": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
-    "summary": "Speaking at a Wall Street Journal tech conference on Wednesday, the executive touted how the company had been gaining ground in the enterprise market, where rival Anthropic had already successfully made inroads.",
-    "published": "2026-11-05T18:02:27+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Claude can now analyze your spending with its new Personal Finance tool",
-    "link": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
-    "summary": "With Personal Finance in Claude, users can connect their bank and card accounts through Plaid and ask questions about their finances.",
-    "published": "2026-11-05T18:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Axiom Math wants to keep AI slop out of mathematics",
-    "link": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/",
-    "summary": "As AI floods math with unchecked proofs, Axiom Math is betting on verification. The startup\u2019s AI agents just formally verified the Stacks Project, one of the field\u2019s biggest libraries.",
-    "published": "2026-11-05T16:16:45+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Protesters break into Microsoft data center site in Amsterdam",
-    "link": "https://www.theverge.com/news/1028549/protesters-microsoft-data-center-site-amsterdam",
-    "summary": "Protesters have broken into a construction site of a new Microsoft data center in Amsterdam this morning. Members of the Geef Tegengas group helped organize the protest against the construction of three 85-meter data center towers in the outskirts of Amsterdam. Reuters reports th",
-    "published": "2026-11-06T11:55:19+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI is stepping back from NDAs for data center projects",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-    "summary": "Following this week's midterms where voters resoundingly voiced their opposition to data center expansion, OpenAI today announced new commitments to communities where it is working on data center projects, including that it won't use non-disclosure agreements (NDAs) with public o",
-    "published": "2026-11-06T00:37:56+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Airbnb is working on an AI travel agent",
-    "link": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-    "summary": "Airbnb plans to roll out an AI agent in the first half of 2027 that will help users plan and book travel, the company said in its Q3 2026 earnings shareholder letter released today. \"Today's AI agents are good at simple, routine tasks, like making a restaurant reservation or sche",
-    "published": "2026-11-06T00:06:12+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Perplexity launches its own take on AI agents for work",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-    "summary": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already use. Teammates integr",
-    "published": "2026-11-05T22:26:50+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Muse has a voice mode now",
-    "link": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
-    "summary": "Meta now lets you have voice conversations with your Muse AI agent in real time, CEO Mark Zuckerberg announced today. The feature has been rolled out to me, and I gave it a spin on the iOS app while writing this article. As you chat with your Muse agent, the avatar at the top of ",
-    "published": "2026-11-05T19:03:04+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Claude AI can plug directly into your bank account",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-    "summary": "Anthropic has a new pitch for managing your personal finances: let Claude do it instead, with a new Personal Finance feature that connects it to your bank and card accounts via the Plaid bank bridging platform. You can ask the chatbot \"where did my money go this month,\" for examp",
-    "published": "2026-11-05T18:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "\u2018Total repudiation\u2019: The blue wave is about to hit AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai",
-    "summary": "On Tuesday night, Democrats made history as they took control of the House and the Senate, and a blue wave swept through traditionally red and swing states - with the nation's first Black woman governor elected in Georgia, the country's first Native American woman governor electe",
-    "published": "2026-11-05T17:51:52+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Grimes is going to star in an AI movie that\u2019s coming to theaters",
-    "link": "https://www.theverge.com/entertainment/1026282/grimes-ai-movie",
-    "summary": "The AI-generated sci-fi film Gods Don't Give Gifts has added a bit of star power: Pop star Grimes is going to appear in the movie. Billed as \"the first AI film to come to theatres,\" Gods Don't Give Gifts is a notable test case for the commercial potential of AI films, and it rele",
-    "published": "2026-11-05T17:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI says its new cybersecurity model is better at not hacking other companies",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
-    "summary": "OpenAI is launching GPT-6 Cyber, the latest version of its cybersecurity AI model, which it says is better at finding vulnerabilities and less likely to go rogue and hack other platforms in the process. OpenAI says that during testing, GPT-6 Cyber went out of bounds less than 1 p",
-    "published": "2026-11-05T17:00:00+00:00",
-    "first_seen": "2026-11-06T14:00:37.935456+00:00"
-  },
-  {
     "source": "ZDNet AI",
     "source_tier": 2,
     "title": "Alpine Linux and OpenSSH patch flaw that\u2019s as bad as it can get",
     "link": "https://www.zdnet.com/tech/alpine-linux-openssh-patch-flaw/",
     "summary": "This dangerous Linux security hole must be patched as soon as possible.",
     "published": "2026-11-07T00:00:45+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Android is getting my favorite iOS tracking feature \u2013 what to expect",
-    "link": "https://www.zdnet.com/tech/android-find-hub-left-behind-upgrade/",
-    "summary": "\u2018Notify when left behind\u2019 is making its way to Android \u2013 but to limited devices for now.",
-    "published": "2026-11-06T17:48:15+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Thinking Machines\u2019 new model takes the lead in western open-weight AI",
-    "link": "https://www.zdnet.com/innovation/thinking-machines-inkling-2-small-open-weight/",
-    "summary": "Another competitive model developed outside of China could change the open-weight landscape.",
-    "published": "2026-11-06T17:08:33+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Apple will monitor your public iCloud links now, starting with iOS 27.3",
-    "link": "https://www.zdnet.com/innovation/apple-monitor-public-icloud-links-27-3-harmful-content/",
-    "summary": "Under Apple\u2019s new policy, the company will scan publicly shared iCloud links for harmful content \u2013 and possibly ban violators.",
-    "published": "2026-11-06T16:21:55+00:00",
     "first_seen": "2026-11-07T12:45:03.850410+00:00"
   },
   {
@@ -312,60 +24,6 @@
     "link": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
     "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks.",
     "published": "2026-11-06T22:53:46+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-    "link": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-    "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool.",
-    "published": "2026-11-06T18:44:38+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-    "link": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-    "summary": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers.",
-    "published": "2026-11-06T18:44:20+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "How a Blue Wave midterm might reshape the AI industry",
-    "link": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-    "summary": "Democrats\u2019 historic victories in this week\u2019s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday \u2014 in all but one, the majority voted to impose more restrictions on data center development. And even ",
-    "published": "2026-11-06T18:00:00+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "After the midterms, is the AI industry in for a rough two years?",
-    "link": "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
-    "summary": "Democrats\u2019 historic victories in this week\u2019s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday \u2014 in all but one, the majority voted to impose more restrictions on data center development. And even ",
-    "published": "2026-11-06T17:23:52+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Ramp data shows AI spending stalling just as Anthropic nears its IPO",
-    "link": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
-    "summary": "AI usage keeps climbing, but spending has stalled. Price cuts and smarter cost controls among the biggest spenders could challenge investor assumptions about AI hypergrowth.",
-    "published": "2026-11-06T15:54:47+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "After blocking Muse, Amazon now lets users text Alexa to help them shop",
-    "link": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/",
-    "summary": "Amazon said that the feature will roll out to millions of users in coming weeks.",
-    "published": "2026-11-06T14:10:00+00:00",
     "first_seen": "2026-11-07T12:45:03.850410+00:00"
   },
   {
@@ -402,51 +60,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
     "summary": "Massive new data centers are the physical foundation for tech companies\u2019 hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and th",
     "published": "2026-11-06T20:02:22+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Meta\u2019s Muse AI can create custom \u2018spaces\u2019 for the version of the app you need right now",
-    "link": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-    "summary": "Meta will now allow you to build customized, app-like experiences within Muse. The new feature, called \"spaces,\" allows its AI assistant to build things like a shopping hub, school dashboard, music tracker, trivia game, and more, which you can interact with directly in the Muse a",
-    "published": "2026-11-06T18:10:10+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "AI is the new dating dealbreaker",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity",
-    "summary": "When Irene moved to San Francisco last year, she started using dating apps as a way to meet new people, get to know her new city, and connect with others who care about the things she does. After the 25-year-old analyst downloaded Hinge and started swiping, she noticed a trend. \"",
-    "published": "2026-11-06T17:00:00+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Big Tech lost big in the 2026 election",
-    "link": "https://www.theverge.com/podcast/1028731/2026-midterms-tech-ai-vergecast",
-    "summary": "On Tuesday, millions of American voters went to the polls and voted overwhelmingly for Democrats and against AI. The fight against Big Tech is about to come roaring back, and the fight over data centers is looking even harder for the folks trying to build them. On this episode of",
-    "published": "2026-11-06T16:38:02+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "How Akai and Moog are embracing vibe-coded mods",
-    "link": "https://www.theverge.com/tech/1028720/vibe-coding-open-source-inmusic-akai",
-    "summary": "inMusic, the parent company of Akai, Moog, Native Instruments, and more, has decided to embrace the modding community. In an interview with The Verge, inMusic CEO Jack O'Donnell said, \"We're going to provide a toolbox to the community, we're going to provide the inner workings of",
-    "published": "2026-11-06T16:34:39+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Amazon will let you text Alexa your shopping list",
-    "link": "https://www.theverge.com/tech/1028587/amazon-alexa-shopping-ai-text-orders",
-    "summary": "Amazon is adding a new feature to Alexa for Shopping that allows customers to purchase items by texting the AI shopping assistant. Users can describe the products they're looking to buy and/or provide a photograph of the item, and Alexa for Shopping will search for matching resul",
-    "published": "2026-11-06T14:00:00+00:00",
     "first_seen": "2026-11-07T12:45:03.850410+00:00"
   },
   {
@@ -4104,15 +3717,6 @@
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
   },
   {
-    "source": "Microsoft 365 Blog",
-    "source_tier": 1,
-    "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
-    "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
-    "summary": "Greater model choice, consistent protection. Claude models are coming to the EU Data Boundary in Microsoft Copilot.\nThe post Bringing Claude models in Microsoft Copilot into the EU Data Boundary appeared first on Microsoft Copilot Blog.",
-    "published": "2026-11-05T16:00:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
     "source": "Power BI Blog",
     "source_tier": 1,
     "title": "Paginated reports in Power BI support outbound access protection (Preview)",
@@ -5812,5 +5416,176 @@
     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed the",
     "published": "2026-12-05T19:49:32+00:00",
     "first_seen": "2026-12-06T15:27:30.034638+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+    "summary": "We're retiring\u00a0standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ",
+    "published": "2026-12-07T17:00:00+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Cryptography\u2014which hides sensitive data like bank information and state secrets behind exceedingly difficult math\u2014is something you rarely hear",
+    "published": "2026-12-07T18:28:21+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+    "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pacho",
+    "published": "2026-12-07T13:10:00+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development ",
+    "published": "2026-12-07T11:21:08+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Android Auto\u2019s massive overhaul is coming soon: 3 long-awaited upgrades",
+    "link": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
+    "summary": "An early look at Android Auto\u2019s redesigned interface reveals a systemwide light mode and other big changes expected in 2027.",
+    "published": "2026-12-07T17:30:27+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+    "link": "https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+    "summary": "Poor AI implementation could prompt a \u2018Gen Zexit\u2019 from the workforce. The solution? Try solving real problems for them.",
+    "published": "2026-12-07T17:23:45+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "AI just got way better at remote work \u2013 but don\u2019t freak out yet, CAIS researcher says",
+    "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+    "summary": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
+    "published": "2026-12-07T16:15:23+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "published": "2026-12-07T15:47:33+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "published": "2026-12-07T14:09:15+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "published": "2026-12-07T14:00:00+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "published": "2026-12-07T13:00:00+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "published": "2026-12-06T21:42:49+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "summary": "This was probably inevitable.",
+    "published": "2026-12-06T21:03:40+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "published": "2026-12-06T20:29:22+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+    "published": "2026-12-06T16:32:36+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow ",
+    "published": "2026-12-07T18:26:12+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Welcome to the age of AI paranoia",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a",
+    "published": "2026-12-07T12:30:00+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman su",
+    "published": "2026-12-06T19:11:59+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flag",
+    "published": "2026-12-06T16:21:15+00:00",
+    "first_seen": "2026-12-07T18:54:24.713738+00:00"
   }
 ]

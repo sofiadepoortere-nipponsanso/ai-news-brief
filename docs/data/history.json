@@ -1,68 +1,5 @@
 [
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Alpine Linux and OpenSSH patch flaw that\u2019s as bad as it can get",
-    "link": "https://www.zdnet.com/tech/alpine-linux-openssh-patch-flaw/",
-    "summary": "This dangerous Linux security hole must be patched as soon as possible.",
-    "published": "2026-11-07T00:00:45+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Crusoe sells troubled Wyoming data center project to Google",
-    "link": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-    "summary": "The deal highlights the challenges of developing massive AI data centers.",
-    "published": "2026-11-07T01:40:28+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-    "link": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-    "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks.",
-    "published": "2026-11-06T22:53:46+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-    "summary": "Anthropic is using AI to build more powerful AI. And it appears to be working remarkably well, with the company's models improving roughly twice as quickly as a year ago, with little indication of slowing down. That's according to a new report published Thursday by the AI safety ",
-    "published": "2026-11-07T12:30:00+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-    "summary": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world's most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion.",
-    "published": "2026-11-06T23:46:18+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-    "link": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-    "summary": "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen Huang, according to The New York Times. The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence the company to push ",
-    "published": "2026-11-06T23:00:44+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "All the latest updates on AI data centers",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-    "summary": "Massive new data centers are the physical foundation for tech companies\u2019 hopes and dreams for AI. But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and th",
-    "published": "2026-11-06T20:02:22+00:00",
-    "first_seen": "2026-11-07T12:45:03.850410+00:00"
-  },
-  {
     "source": "TechCrunch AI",
     "source_tier": 2,
     "title": "After the midterms, things are looking rocky for Elon Musk and data centers",
@@ -78,33 +15,6 @@
     "link": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
     "summary": "A memo circulated earlier this year reportedly claimed that China\u2019s Ministry of State Security recruited a female technology executive to spy on Nvidia's CEO.",
     "published": "2026-11-07T21:17:08+00:00",
-    "first_seen": "2026-11-08T13:03:06.040748+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "NYT Cooking\u2019s AI assistant saved my weeknight chicken, but almost ruined my cake",
-    "link": "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-    "summary": "Around 7PM each weeknight, I find myself standing in front of the fridge, trying to decide on something for dinner that won't make my husband complain, \"Chicken again?\" Yes, I should meal plan more, but I don't, so this is where I'm at. A nightly battle in which the chicken usual",
-    "published": "2026-11-07T15:50:00+00:00",
-    "first_seen": "2026-11-08T13:03:06.040748+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The US let Nvidia sell chips to an empty office in China",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-    "summary": "Concerns are being raised that neither the Commerce Department nor Nvidia are doing their due diligence when it comes to vetting Chinese firms cleared to handle the company's H200 AI chips. According to The New York Times, New Matrix is on the list of approved firms, yet its offi",
-    "published": "2026-11-07T15:43:45+00:00",
-    "first_seen": "2026-11-08T13:03:06.040748+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "AI broke the cybersecurity world. What\u2019s next?",
-    "link": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-    "summary": "Today, I\u2019m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now. This episode is part one of a special series looking at AI in real life. I\u2019ve always enjoyed talking to Alex because he\u2019s so d",
-    "published": "2026-11-07T15:00:00+00:00",
     "first_seen": "2026-11-08T13:03:06.040748+00:00"
   },
   {
@@ -5587,5 +5497,239 @@
     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flag",
     "published": "2026-12-06T16:21:15+00:00",
     "first_seen": "2026-12-07T18:54:24.713738+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+    "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act\nbaertal\nTue, 12/08/2026 - 09:16\n\n\n\n  \n        \n              \n                                The European Commission has today designated the first gatekeepers for cloud computing service",
+    "published": "2026-12-08T08:16:28+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go\u2014says the model will help",
+    "published": "2026-12-08T17:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Energy Systems for the Future",
+    "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+    "summary": "",
+    "published": "2026-12-08T15:54:39+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: The retro tech revival and AI\u2019s communication problem",
+    "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Lu",
+    "published": "2026-12-08T13:10:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Why nostalgia and retro tech went mainstream this year",
+    "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+    "summary": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game B",
+    "published": "2026-12-08T09:40:15+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 \u2013 how to try it",
+    "link": "https://www.zdnet.com/tech/safari-adaptive-dark-mode-ios-27-3/",
+    "summary": "Apple is finally solving a longstanding Dark Mode pain point. Here\u2019s how to try it, and what it means for your website.",
+    "published": "2026-12-08T17:32:13+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Google\u2019s new Nano Banana 3 could be a Photoshop killer",
+    "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+    "summary": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
+    "published": "2026-12-08T17:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Fitbit Edge just got 4 new features \u2013 how to grab the update",
+    "link": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/",
+    "summary": "The fitness tracker\u2019s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+    "published": "2026-12-08T16:49:34+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas \u2013 with one request",
+    "link": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/",
+    "summary": "He specifically said, \u2018I expect everybody to relax over the holidays. Including me.\u2019",
+    "published": "2026-12-08T13:19:35+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+    "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+    "summary": "Poor AI implementation could prompt a \u2018Gen Zexit\u2019 from the workforce. The solution? Try solving real problems for them.",
+    "published": "2026-12-07T17:23:45+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "published": "2026-12-08T17:00:38+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "published": "2026-12-08T17:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nothing\u2019s $199 notetaking earbuds is the company\u2019s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "published": "2026-12-08T16:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "published": "2026-12-08T16:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+    "published": "2026-12-08T15:47:40+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "published": "2026-12-08T15:41:08+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "published": "2026-12-08T15:01:22+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "published": "2026-12-08T14:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "published": "2026-12-08T11:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "published": "2026-12-07T23:21:34+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "published": "2026-12-07T21:23:35+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "published": "2026-12-07T20:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+    "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful edit",
+    "published": "2026-12-08T17:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+    "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sex",
+    "published": "2026-12-08T16:00:00+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The Verge\u2019s 2026 in review",
+    "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters\u2019 reflections on the last 12 months of tech, political, and cultural trends. If you\u2019ve struggled to keep straight the AI breakthroughs from the AI sec",
+    "published": "2026-12-08T13:35:49+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and",
+    "published": "2026-12-08T11:35:34+00:00",
+    "first_seen": "2026-12-08T17:57:07.103290+00:00"
   }
 ]

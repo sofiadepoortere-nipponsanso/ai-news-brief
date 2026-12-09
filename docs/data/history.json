@@ -1,23 +1,5 @@
 [
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "After the midterms, things are looking rocky for Elon Musk and data centers",
-    "link": "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/",
-    "summary": "On Equity, we unpacked what the midterms mean for the tech industry.",
-    "published": "2026-11-07T22:07:22+00:00",
-    "first_seen": "2026-11-08T13:03:06.040748+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
-    "link": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
-    "summary": "A memo circulated earlier this year reportedly claimed that China\u2019s Ministry of State Security recruited a female technology executive to spy on Nvidia's CEO.",
-    "published": "2026-11-07T21:17:08+00:00",
-    "first_seen": "2026-11-08T13:03:06.040748+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "The Download: empty AI climate claims, and an Nvidia investigation",
@@ -96,24 +78,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
     "summary": "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to spy on the company. A statement posted by the board of directors reads: ",
     "published": "2026-11-08T20:22:39+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple is racing to make Siri more agentic",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-    "summary": "Bloomberg's Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate the Siri roadmap and deliver a powerful AI agent that can compete with OpenAI's Dots or Meta's Muse. While Federighi has delivered a functional version of Siri AI on an incredibly sho",
-    "published": "2026-11-08T19:18:19+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Elvis and Eminem rights holders are suing Suno",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit",
-    "summary": "Suno is facing yet another pair of lawsuits. A group of rights holders of Elvis Presley's music and the publisher of some of Eminem's biggest records are suing the AI music company, claiming it illegally generates music and lyrics that mimic those artists. The lawyers in the Pres",
-    "published": "2026-11-08T17:23:19+00:00",
     "first_seen": "2026-11-09T15:46:06.868102+00:00"
   },
   {
@@ -5731,5 +5695,374 @@
     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and",
     "published": "2026-12-08T11:35:34+00:00",
     "first_seen": "2026-12-08T17:57:07.103290+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201cAI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former ",
+    "published": "2026-12-09T14:54:05+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Fraud prevention as a catalyst for growth",
+    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o",
+    "published": "2026-12-09T14:22:13+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photo",
+    "published": "2026-12-09T13:10:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Claude can manage your business\u2019s QuickBooks now \u2013 but here\u2019s why I\u2019ll wait",
+    "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+    "summary": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills \u2013 but as a long-time Claude and QuickBooks user, I have concerns.",
+    "published": "2026-12-09T19:58:53+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "How Claude\u2019s new artifacts hub lets you explore coworkers\u2019 tools",
+    "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+    "summary": "Anthropic\u2019s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+    "published": "2026-12-09T19:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Two new Android Auto and CarPlay adapters pack Wi-Fi 6 \u2013 they\u2019re tiny and under $70",
+    "link": "https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay/",
+    "summary": "AAWireless just launched the Nano and Nexus adapters. Here\u2019s what to know.",
+    "published": "2026-12-09T18:26:01+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "The new Zorin OS 18.2 may be the best way to ditch Windows \u2013 here\u2019s why",
+    "link": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
+    "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here\u2019s everything that\u2019s new and improved.",
+    "published": "2026-12-09T17:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "YouTube is finally coming to Android Auto \u2013 with a catch",
+    "link": "https://www.zdnet.com/tech/youtube-android-auto-compatibility/",
+    "summary": "Android Auto users can finally ditch annoying workarounds for native YouTube support, but not for every make and model.",
+    "published": "2026-12-09T16:37:48+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "How to use Firefox\u2019s new free VPN on your iPhone \u2013 and when to upgrade",
+    "link": "https://www.zdnet.com/tech/iphone-firefox-free-built-in-vpn-ios/",
+    "summary": "The Firefox for iOS built-in VPN should work fine for web browsing and email, although it can block certain iOS features.",
+    "published": "2026-12-09T16:20:07+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Agents used 24x more tokens than us in 2026 \u2013 and 9 other \u2018State of AI\u2019 findings",
+    "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
+    "summary": "OpenRouter\u2019s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here\u2019s why.",
+    "published": "2026-12-09T13:00:32+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "4 skills security pros need now that AI rewrote all the job descriptions",
+    "link": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
+    "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here\u2019s how to kickstart your career, according to new research.",
+    "published": "2026-12-09T11:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Ultramarine Linux just made a major desktop switch \u2013 and it\u2019s better than ever",
+    "link": "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/",
+    "summary": "With KDE Plasma replacing Budgie, this Linux distro offers a faster, more flexible, and arguably more user-friendly take on Fedora.",
+    "published": "2026-12-08T21:14:26+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+    "summary": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "published": "2026-12-08T19:33:36+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro \u2013 what to know if you own one",
+    "link": "https://www.zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro/",
+    "summary": "Google has ended support for the Pixel 6 and Pixel 6 Pro. Here\u2019s what to know.",
+    "published": "2026-12-08T18:03:55+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Some businesses simply can\u2019t stop a compromised agent, report finds",
+    "link": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+    "summary": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+    "published": "2026-12-08T17:55:26+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI\u2019s Jevons paradox may be losing steam",
+    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "published": "2026-12-09T20:04:30+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "published": "2026-12-09T19:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
+    "published": "2026-12-09T17:50:19+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "published": "2026-12-09T17:47:47+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "published": "2026-12-09T17:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "published": "2026-12-09T16:30:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "published": "2026-12-09T15:25:26+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "summary": "Google has launched its own breed of cute little AI helpers.",
+    "published": "2026-12-09T14:30:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "published": "2026-12-09T14:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "summary": "It\u2019s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
+    "published": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "published": "2026-12-08T23:54:44+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "published": "2026-12-08T23:06:51+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d",
+    "published": "2026-12-08T20:32:13+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+    "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "published": "2026-12-08T20:08:46+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "published": "2026-12-08T19:45:07+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "published": "2026-12-08T18:04:02+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "published": "2026-12-08T18:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "published": "2026-12-08T16:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and fai",
+    "published": "2026-12-09T18:20:18+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sound",
+    "published": "2026-12-09T17:34:17+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual ",
+    "published": "2026-12-09T14:30:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verg",
+    "published": "2026-12-09T12:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in crypto",
+    "published": "2026-12-08T21:31:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against o",
+    "published": "2026-12-08T19:40:46+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smit",
+    "published": "2026-12-08T18:21:20+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Canva\u2019s new AI agent can design across its entire platform",
+    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, s",
+    "published": "2026-12-08T18:00:00+00:00",
+    "first_seen": "2026-12-09T20:21:29.954446+00:00"
   }
 ]

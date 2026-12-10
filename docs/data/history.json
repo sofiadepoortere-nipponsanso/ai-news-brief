@@ -2,96 +2,6 @@
   {
     "source": "MIT Technology Review",
     "source_tier": 2,
-    "title": "The Download: empty AI climate claims, and an Nvidia investigation",
-    "link": "https://www.technologyreview.com/2026/11/09/1148176/the-download-empty-ai-climate-claims-and-an-nvidia-investigation/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Opinion: The climate case for AI has not been made\u00a0 \u2014By Mary Nichols, distinguished counsel at the UCLA School of Law and the former chair of ",
-    "published": "2026-11-09T13:15:00+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Innovating with AI in the special chemicals industry",
-    "link": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
-    "summary": "As companies look to accelerate innovation with artificial intelligence, cloud computing, and advanced modeling, the primary challenge is connecting new technologies to reliable data, scientific expertise, and the practical realities of bringing products to market. For specialty ",
-    "published": "2026-11-09T13:00:00+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The climate case for AI has not been made",
-    "link": "https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/",
-    "summary": "This week, as countries meet in Antalya, Turkey for the United Nations climate conference, one topic likely to dominate the conversation is artificial intelligence. The host has already called on countries to commit to ensuring that AI is designed, powered, and deployed in ways t",
-    "published": "2026-11-09T10:00:00+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Automattic debuts a platform to deploy vibe coding apps amid a changing internet",
-    "link": "https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/",
-    "summary": "Automattic aims to compete with likes of Lovable with Spacefast",
-    "published": "2026-11-09T14:00:00+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Is Jensen Huang\u2019s job on the line? Yale\u2019s Jeffrey Sonnenfeld estimates it\u2019s \u201cabout a 50-50\u201d",
-    "link": "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50/",
-    "summary": "Nvidia\u2019s board is investigating Jensen Huang over his relationship with a suspected Chinese spy, and Yale\u2019s Jeffrey Sonnenfeld thinks it\u2019s roughly a coin flip whether Huang stays on as CEO.",
-    "published": "2026-11-09T05:26:29+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia will investigate CEO Jensen Huang\u2019s relationship with possible Chinese spy",
-    "link": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
-    "summary": "In a memo to the company, Huang admitted that he had an affair.",
-    "published": "2026-11-08T21:00:11+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jonathan Kanter is using AI to take on Big Tech",
-    "link": "https://www.theverge.com/policy/1029652/kanter-doj-biden-legal-tech",
-    "summary": "When Jonathan Kanter stepped down as head of the Justice Department's Antitrust Division in 2024, he set out to keep fighting to dismantle illegal monopolies. But this time, he's continuing the fight in the private sector, and with a perhaps unexpected tool: AI. Alongside former ",
-    "published": "2026-11-09T14:30:00+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Here\u2019s the full text of Jensen Huang\u2019s memo to Nvidia",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-    "summary": "On Sunday, Nvidia announced it was launching an investigation into CEO Jensen Huang's relationship with Alice Huang, an AI executive and agent of the Chinese government. In addition to the Board of Directors announcing the investigation, Huang sent a memo to Nvidia employees ackn",
-    "published": "2026-11-08T22:54:50+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Nvidia is investigating Jensen Huang\u2019s relationship with an alleged Chinese spy",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
-    "summary": "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to spy on the company. A statement posted by the board of directors reads: ",
-    "published": "2026-11-08T20:22:39+00:00",
-    "first_seen": "2026-11-09T15:46:06.868102+00:00"
-  },
-  {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Announcing the retirement of R and Python visuals in Power BI",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Announcing-the-retirement-of-R-and-Python-visuals-in-Power-BI/ba-p/5400748",
-    "summary": "The built-in R and Python visuals in Power BI will retire in May 2027.\nWhat changes\nThis retirement applies only to R and Python visuals in interactive Power BI reports. Python scripts used in Power Query to populate tables are not affected.\n\nPower BI service: At retirement, all ",
-    "published": "2026-11-09T19:00:39+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
     "title": "The Download: Pelosi\u2019s successor targets AI and data centers face power woes",
     "link": "https://www.technologyreview.com/2026/11/10/1148150/the-download-pelosi-successor-ai-regulation-data-center-backlash/",
     "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Nancy Pelosi\u2019s replacement is ready to regulate AI \u2014Grace Huckins As a California state senator, Scott Wiener authored legislation aimed at cu",
@@ -105,24 +15,6 @@
     "link": "https://www.technologyreview.com/2026/11/10/1147726/evolving-metal-extraction-processes/",
     "summary": "The metals industry has experienced transformational moments before: the Bessemer process, flash smelting, electric arc furnaces, and modern continuous casting all changed what was possible. Yet, for more than a century, most extraction processes rely on techniques and pathways t",
     "published": "2026-11-10T13:00:00+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The backlash about data centers might really just be about electricity",
-    "link": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. As voters went to the polls across the US last week, I was in Ashburn, Virginia, part of what\u2019s known as Data Center Alley\u2014the world\u2019s largest",
-    "published": "2026-11-09T19:35:33+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Nancy Pelosi\u2019s replacement is ready to regulate AI",
-    "link": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-    "summary": "As a California state senator, Scott Wiener authored legislation aimed at curbing the risks of advanced AI. Now, after winning a tight congressional race for former Speaker of the House Nancy Pelosi\u2019s open San Francisco seat, he could play a key role in setting federal AI policy.",
-    "published": "2026-11-09T17:05:43+00:00",
     "first_seen": "2026-11-10T14:38:43.408518+00:00"
   },
   {
@@ -150,60 +42,6 @@
     "link": "https://www.zdnet.com/tech/can-you-still-trust-proton/",
     "summary": "The Swiss software company has built its reputation on a commitment to privacy. Did its CEO just destroy the trust of its customer base?",
     "published": "2026-11-10T12:17:11+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "You can change Windows settings directly from a search now \u2013 how to try it",
-    "link": "https://www.zdnet.com/tech/windows-11-control-settings-from-search-insiders-preview/",
-    "summary": "The latest Windows 11 Insiders Preview enhances the Search feature so that you can access specific settings right from a search window.",
-    "published": "2026-11-09T19:33:24+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "AMD confirms GPU driver bug is wearing out your SSD \u2013 how to stop it",
-    "link": "https://www.zdnet.com/tech/amd-confirms-gpu-driver-bug-is-wearing-out-your-ssd-how-to-stop-it/",
-    "summary": "AMD has admitted a bug within its External Events Utility is wearing out SSDs, and promises a fix.",
-    "published": "2026-11-09T18:30:49+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Ready for a Siri AI agent? Apple under pressure to upgrade its assistant faster",
-    "link": "https://www.zdnet.com/home-and-office/apple-siri-ai-agentic-strategy/",
-    "summary": "Apple\u2019s public-facing satisfaction with the Siri AI launch obscures internal pressures and tensions.",
-    "published": "2026-11-09T17:54:25+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Android Auto requires Android 11 or higher now \u2013 check your compatibility",
-    "link": "https://www.zdnet.com/tech/android-auto-new-requirements-android-11/",
-    "summary": "Android Auto\u2019s minimum requirements have changed. Here\u2019s what to know.",
-    "published": "2026-11-09T17:46:42+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Samsung\u2019s new SmartTag 3 debuts with next-gen Bluetooth \u2013 and one big problem",
-    "link": "https://www.zdnet.com/tech/samsung-smart-tag-3-channel-sounding/",
-    "summary": "The Galaxy SmartTag 3 supports emerging Bluetooth tracking tech, but it\u2019s not a match for Samsung\u2019s OS exclusivity.",
-    "published": "2026-11-09T17:46:38+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Samsung mulls Galaxy AI usage limits and subscription tiers \u2013 what we know",
-    "link": "https://www.zdnet.com/innovation/samsung-galaxy-ai-paid-subscription/",
-    "summary": "Galaxy device owners who are heavy AI users would likely start paying for some features they\u2019ve long enjoyed for free.",
-    "published": "2026-11-09T16:55:56+00:00",
     "first_seen": "2026-11-10T14:38:43.408518+00:00"
   },
   {
@@ -297,60 +135,6 @@
     "first_seen": "2026-11-10T14:38:43.408518+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
-    "link": "https://techcrunch.com/2026/11/09/jensen-huang-pulls-out-of-elevenlabs-summit-amid-nvidia-controversy/",
-    "summary": "The Nvidia CEO also pulled out of an Anthropic event earlier.",
-    "published": "2026-11-09T20:09:06+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-    "link": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-    "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users.",
-    "published": "2026-11-09T19:24:51+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jensen Huang\u2019s affair with alleged Chinese spy puts Nvidia\u2019s China ambitions under scrutiny",
-    "link": "https://techcrunch.com/2026/11/09/jensen-huangs-affair-with-alleged-chinese-spy-puts-nvidias-china-ambitions-under-scrutiny/",
-    "summary": "Jensen Huang\u2019s alleged affair with a suspected Chinese spy threatens to complicate Nvidia\u2019s lobbying efforts to loosen U.S. chip export restrictions and maintain access to China\u2019s lucrative AI market.",
-    "published": "2026-11-09T18:09:52+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-    "link": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
-    "summary": "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna.",
-    "published": "2026-11-09T18:00:00+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic joins AI\u2019s natural gas frenzy, buys $3.4B worth of turbines",
-    "link": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-    "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse.",
-    "published": "2026-11-09T16:56:54+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Medium\u2019s new TK app brings AI assistance directly into the writing process",
-    "link": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-    "summary": "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing.",
-    "published": "2026-11-09T16:12:28+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Anthropic targets $1.4 trillion IPO",
@@ -420,24 +204,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
     "summary": "The leather-jacketed CEO of Nvidia, Jensen Huang, has acknowledged an affair with Megaspeed exec Alice Huang, spurring an investigation by his company and intense discussions worldwide. Recent reporting noted that since last year, US intelligence reports had identified Alice Huan",
     "published": "2026-11-09T23:07:59+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The global pledge to use AI for climate good is a cruel joke",
-    "link": "https://www.theverge.com/science/1030252/ai-data-center-climate-pledge-united-nations-cop31",
-    "summary": "At this point, reading through the latest splashy pledge to use AI for the good of the environment feels like downing a nonalcoholic beer. Admittedly, I'm suspicious from the onset. How can this be good? But I love beer and our planet enough to give it a whirl - and hey, why not ",
-    "published": "2026-11-09T21:13:16+00:00",
-    "first_seen": "2026-11-10T14:38:43.408518+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple\u2019s $50 Intelligence Usage Packs extend access to some AI features",
-    "link": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-    "summary": "After publishing a support article in early September outlining usage limits for some Apple Intelligence features, the company has updated Logic Pro with an option to \"Buy More Usage\" for a one-time purchase price of $49.99, as spotted by 9to5Mac. It has a built-in AI assistant t",
-    "published": "2026-11-09T19:09:58+00:00",
     "first_seen": "2026-11-10T14:38:43.408518+00:00"
   },
   {
@@ -2400,15 +2166,6 @@
     "link": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
     "summary": "Plus: CucumberVision!",
     "published": "2026-11-16T14:01:15+00:00",
-    "first_seen": "2026-11-18T15:25:59.617976+00:00"
-  },
-  {
-    "source": "Import AI",
-    "source_tier": 3,
-    "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-    "link": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-    "summary": "When do you think we'll have robots on the moon?",
-    "published": "2026-11-09T13:31:34+00:00",
     "first_seen": "2026-11-18T15:25:59.617976+00:00"
   },
   {
@@ -6064,5 +5821,293 @@
     "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, s",
     "published": "2026-12-08T18:00:00+00:00",
     "first_seen": "2026-12-09T20:21:29.954446+00:00"
+  },
+  {
+    "source": "Azure AI Blog",
+    "source_tier": 1,
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+    "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical work",
+    "published": "2026-12-09T18:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+    "summary": "In August, we introduced\u00a0VS Code integration for Power BI Desktop. Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.\u00a0\nNow, we\u2019re building on that experience by making Power BI\u2019s agentic authoring c",
+    "published": "2026-12-10T22:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it\u2019s on track In April 2025, the AI Futures Project released \u201cAI 2027,\u201d an influenti",
+    "published": "2026-12-10T13:10:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The EV transition is coming. What happens to gas stations?",
+    "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+    "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won\u2019t need all the gas stations we have in operation today. As researchers found",
+    "published": "2026-12-10T11:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+    "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhar",
+    "published": "2026-12-10T10:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Google\u2019s 2026 Year in Search is here \u2013 A certain video game topped the charts",
+    "link": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+    "summary": "Google\u2019s 2026 Year in Search details the most-searched sports, movies, games, and more.",
+    "published": "2026-12-10T20:40:23+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "How Spotify\u2019s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
+    "link": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
+    "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
+    "published": "2026-12-10T18:33:19+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "ChatGPT users can book doctor appointments through the app now \u2013 how it works",
+    "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+    "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
+    "published": "2026-12-10T18:13:30+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
+    "link": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+    "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
+    "published": "2026-12-10T18:10:47+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Proton launches Lumo Code, an open-source coding agent \u2013 but can you trust it?",
+    "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+    "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
+    "published": "2026-12-10T11:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "published": "2026-12-10T21:20:03+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "published": "2026-12-10T21:14:59+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "published": "2026-12-10T18:49:39+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "published": "2026-12-10T16:39:55+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "published": "2026-12-10T16:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "published": "2026-12-10T15:20:13+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+    "published": "2026-12-10T14:58:02+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "published": "2026-12-10T13:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "published": "2026-12-10T02:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "published": "2026-12-10T00:38:14+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "published": "2026-12-09T22:26:39+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "published": "2026-12-09T22:19:32+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "published": "2026-12-09T21:48:56+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "published": "2026-12-09T21:17:22+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "published": "2026-12-09T20:53:13+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the updat",
+    "published": "2026-12-10T21:59:56+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it",
+    "published": "2026-12-10T21:28:16+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google\u2019s new Gemini transcription models are built right into the app",
+    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, accordi",
+    "published": "2026-12-10T19:29:32+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Cryptography for normies",
+    "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors an",
+    "published": "2026-12-10T17:37:01+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "summary": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founde",
+    "published": "2026-12-10T15:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "I wore Google\u2019s trendy new AI glasses for a week",
+    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look coo",
+    "published": "2026-12-10T14:00:00+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protecti",
+    "published": "2026-12-09T23:19:04+00:00",
+    "first_seen": "2026-12-10T22:14:57.563864+00:00"
   }
 ]

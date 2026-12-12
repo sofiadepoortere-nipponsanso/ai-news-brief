@@ -2,91 +2,10 @@
   {
     "source": "MIT Technology Review",
     "source_tier": 2,
-    "title": "The Download: preserving minds and weighing open AI risks",
-    "link": "https://www.technologyreview.com/2026/11/11/1148424/the-download-preserving-minds-open-ai-risks/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Six wild ideas for perpetuating your mind As we age, we forget most of what we\u2019ve experienced, yet there\u2019s still undeniable continuity: At 30,",
-    "published": "2026-11-11T13:10:00+00:00",
-    "first_seen": "2026-11-11T13:54:33.445565+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia\u2019s crisis has corporate governance experts reaching for the popcorn",
-    "link": "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/",
-    "summary": "The governance experts we talked to say nobody has seen anything like what's unfolding right now.",
-    "published": "2026-11-11T07:30:51+00:00",
-    "first_seen": "2026-11-11T13:54:33.445565+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
     "title": "The Download: COP31\u2019s climate challenge and the quest for immortality",
     "link": "https://www.technologyreview.com/2026/11/12/1148444/the-download-cop31-climate-talks-cognitive-immortality/",
     "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. What to know about this year\u2019s UN climate talks Thousands of delegates, lobbyists, and journalists have gathered in Antalya, Turkey, for COP31",
     "published": "2026-11-12T13:10:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "What to know about this year\u2019s UN climate talks",
-    "link": "https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/",
-    "summary": "It\u2019s that time of year again: Thousands of delegates, lobbyists, and journalists are gathered for the annual UN climate talks, taking place this time in Antalya, Turkey. COP31 officially kicked off on November 8, marking the beginning of negotiations on one of the biggest stages ",
-    "published": "2026-11-11T17:00:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "This tiny box gives your older tech smart home superpowers \u2013 and it\u2019s only $69",
-    "link": "https://www.zdnet.com/home-and-office/home-assistant-connect-aux-2-hardware-older-tech-smart/",
-    "summary": "Home Assistant gets new equipment to battle planned obsolescence and abandoned cloud services.",
-    "published": "2026-11-11T20:30:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Google Fi now switches between the best mobile networks automatically \u2013 how it works",
-    "link": "https://www.zdnet.com/home-and-office/google-fi-super-network-pixel/",
-    "summary": "Pixel users also get a bonus Wi-Fi upgrade. Here\u2019s what to know.",
-    "published": "2026-11-11T19:41:41+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Oura Ring users may get in-app access to real doctors soon \u2013 what we know",
-    "link": "https://www.zdnet.com/tech/oura-ring-users-may-get-in-app-access-to-real-doctors-soon-what-we-know/",
-    "summary": "Oura\u2019s acquisition of Counsel Health could signal a new dawn for digital care.",
-    "published": "2026-11-11T17:45:55+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Pixel users are getting a major Android Auto update \u2013 and it rivals Siri AI",
-    "link": "https://www.zdnet.com/tech/android-auto-gemini-intelligence-update/",
-    "summary": "More phones are getting Gemini Intelligence, but only Pixel users can access it in a new way.",
-    "published": "2026-11-11T17:11:19+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Claude can collaborate in your team meetings soon \u2013 like an intern",
-    "link": "https://www.zdnet.com/innovation/claude-meetings-workplace-features/",
-    "summary": "Claude is responding \u2018Yes\u2019 to that calendar invite \u2013 with some limitations. Plus: Anthropic launches two more new features that are available now.",
-    "published": "2026-11-11T16:46:09+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Over Ubuntu? Fedora is the Linux distro I\u2019d hop to next \u2013 here\u2019s why",
-    "link": "https://www.zdnet.com/linux/ubuntu-fedora-migration-linux-distro-hopping/",
-    "summary": "If you\u2019re an Ubuntu user considering a leap to Fedora, but you\u2019re hesitating, I explain why you should go ahead and just do it.",
-    "published": "2026-11-11T15:40:30+00:00",
     "first_seen": "2026-11-12T14:55:23.244385+00:00"
   },
   {
@@ -135,96 +54,6 @@
     "first_seen": "2026-11-12T14:55:23.244385+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Why the data center you dread might never even be built",
-    "link": "https://techcrunch.com/video/why-the-data-center-you-dread-might-never-even-be-built/",
-    "summary": "The data center boom is running into serious real-world obstacles, from widespread local opposition and permitting delays to a scramble for electricity.\u00a0Before those challenges even come into play, though, there\u2019s a more basic problem: A lot of the projects being announced may ne",
-    "published": "2026-11-11T20:15:15+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta is losing its longtime head of  infrastructure",
-    "link": "https://techcrunch.com/2026/11/11/meta-is-losing-its-longtime-head-of-infrastructure/",
-    "summary": "Santosh Janardhan, who originally joined the company in 2009, will be stepping down from his role.",
-    "published": "2026-11-11T20:12:01+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "How backlash and red tape continue to slow data centers post-Blue Wave",
-    "link": "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave/",
-    "summary": "The data center boom is running into serious real-world obstacles, from widespread local opposition and permitting delays to a scramble for electricity.\u00a0Before those challenges even come into play, though, there\u2019s a more basic problem: A lot of the projects being announced may ne",
-    "published": "2026-11-11T20:02:14+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-    "link": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/",
-    "summary": "CoreWeave is increasingly asking customers to pay up front, borrowing against specific contracts, and even looking to short-term deals that could lead to higher prices, according to the company\u2019s third-quarter earnings.",
-    "published": "2026-11-11T19:54:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "With $720M round, Britain\u2019s Fractile gets a leg up in the race for AI chips",
-    "link": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
-    "summary": "Fractile has now become one of the top-funded players in the race for purpose-built AI chips.",
-    "published": "2026-11-11T19:34:55+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
-    "link": "https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/",
-    "summary": "Nvidia CEO Jensen Huang has until the end of the day Wednesday to answer a call from House Republicans for a closed-door briefing on his affair with alleged Chinese spy.",
-    "published": "2026-11-11T19:22:22+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Is Jensen Huang\u2019s bad behavior more commonplace than it seems?",
-    "link": "https://techcrunch.com/2026/11/11/is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems/",
-    "summary": "\u201cThere are a lot of senior people in the industry that know this is happening, and are effectively condoning it,\u201d an investment intel consultant said.",
-    "published": "2026-11-11T16:16:07+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI\u2019s quarterly revenue reportedly crosses $10B for the first time",
-    "link": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-    "summary": "Sales of $10 billion represents an almost 50% jump from revenue of $6.7 billion the company recorded in the second quarter.",
-    "published": "2026-11-11T16:14:44+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Databricks\u2019 new AI agent tells CEO Ali Ghodsi the unvarnished truth",
-    "link": "https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/",
-    "summary": "With Databricks at 12,000 employees, AI Ghodsi is the first to admit that he can't know everyone and that they are unlikely to confess the things that go wrong to him. But he doesn't need them to. He uses Databricks' newly revised Genie agent for that.",
-    "published": "2026-11-11T15:00:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-    "link": "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/",
-    "summary": "Like the end-to-end models trained to drive cars, AI agents are probabilistic systems operating in unpredictable environments.",
-    "published": "2026-11-11T14:00:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "I reviewed the Apple HomeView, ask me anything",
@@ -258,33 +87,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
     "summary": "United says it won't let personal AI assistants book tickets on the airline, citing both privacy and regulatory concerns. The company says it hasn't yet seen many people try to use AI agents to book their flights, The Wall Street Journal reports, in line with observations from ot",
     "published": "2026-11-11T21:54:21+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google\u2019s Tabletop AI experiment lets you build custom collaboration apps",
-    "link": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-    "summary": "Google has cooked up a new experimental AI tool called Tabletop that generates customized collaborative hubs to help you coordinate with family, and friends. The Tabletop platform shares some visual similarities with workplace management apps like Asana and Monday, but with a bui",
-    "published": "2026-11-11T16:00:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google\u2019s AlphaGenome 2 zooms in on the cellular roots of disease",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
-    "summary": "Researchers at Google DeepMind have unveiled a new AI model designed to unravel how changes in our DNA affect different cells, giving scientists a more detailed view of a notoriously difficult problem that could hold important clues to the causes of disease - and point the way to",
-    "published": "2026-11-11T15:00:00+00:00",
-    "first_seen": "2026-11-12T14:55:23.244385+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Adobe\u2019s AI experiments let you walk around in photos and interview your characters",
-    "link": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-    "summary": "Some of the most impressive tech that Adobe showcases at its annual Max conference each year is the experimental features it's developing, and the latest of those tools are being announced today: they can transform images into explorable 3D scenes, design AI characters by talking",
-    "published": "2026-11-11T14:00:00+00:00",
     "first_seen": "2026-11-12T14:55:23.244385+00:00"
   },
   {
@@ -5848,5 +5650,77 @@
     "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it",
     "published": "2026-12-11T09:07:13+00:00",
     "first_seen": "2026-12-11T23:06:45.436544+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "published": "2026-12-12T20:50:56+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "published": "2026-12-12T18:00:00+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "published": "2026-12-12T17:27:55+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "published": "2026-12-12T00:11:21+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
+    "published": "2026-12-12T19:13:02+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
+    "published": "2026-12-12T17:24:57+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late",
+    "published": "2026-12-12T12:00:00+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ",
+    "published": "2026-12-11T23:13:05+00:00",
+    "first_seen": "2026-12-12T21:52:59.584907+00:00"
   }
 ]

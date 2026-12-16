@@ -1,14 +1,5 @@
 [
   {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "An overview of Jensen Huang\u2019s messy days",
-    "link": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
-    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on Jensen Huang's resignation and the fallout from Nvidia's leadership crisis, follow Terrence O'Brien. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. ",
-    "published": "2026-11-15T13:00:00+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "The Download: testing tech promises and searching for cognitive immortality",
@@ -5668,5 +5659,185 @@
     "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other th",
     "published": "2026-12-15T11:30:59+00:00",
     "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+    "summary": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act\nAnonymous (not verified)\nWed, 12/16/2026 - 13:00\n\n\n\n  \n        \n              \n                                The European Commission has accepted AliExpress\u2019 action plan to remedy its infr",
+    "published": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "European Commission Digital Strategy",
+    "source_tier": 1,
+    "title": "Guidelines on trusted flaggers under the Digital Services Act",
+    "link": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+    "summary": "Guidelines on trusted flaggers under the Digital Services Act\nAnonymous (not verified)\nWed, 12/16/2026 - 11:25\n\n\n\n  \n        \n              \n                                The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning o",
+    "published": "2026-12-16T10:25:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Bots have taken over the internet. The data confirms it.\u00a0 The internet has never been busier, but at the same time it feels awfully lonely out",
+    "published": "2026-12-16T14:10:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Bots have taken over the internet. The data confirms it",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.\u00a0 That\u2019s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a ",
+    "published": "2026-12-16T14:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Modernizing enterprise infrastructure for AI",
+    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+    "published": "2026-12-16T13:30:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Making data security an advantage in the AI era",
+    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+    "published": "2026-12-16T13:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "summary": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and w",
+    "published": "2026-12-16T10:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Google launches new Gemini Titanium cyber model \u2013 and a \u2018stricter\u2019 tier for access",
+    "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+    "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+    "published": "2026-12-16T16:04:42+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Starlink wins in small countries \u2013 but struggles elsewhere, Cloudflare finds",
+    "link": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+    "summary": "Starlink is filling internet gaps \u2013 but it\u2019s not a replacement for many countries.",
+    "published": "2026-12-16T14:01:55+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Bot traffic grew 94% in 2026, says Cloudflare \u2013 but the internet isn\u2019t dead yet",
+    "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+    "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+    "published": "2026-12-16T14:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "How a ChatGPT trend sparked 2026\u2019s biggest internet traffic spike \u2013 and exposed a darker shift",
+    "link": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+    "summary": "Are you talking to ChatGPT about your personal life?",
+    "published": "2026-12-16T14:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Ramp\u2019s valuation nearly doubles in six months with $3B raise",
+    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "published": "2026-12-16T15:54:58+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "published": "2026-12-16T15:34:04+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "published": "2026-12-16T14:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "summary": "Muse app will be available only on iOS in India at launch",
+    "published": "2026-12-16T03:42:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
+    "published": "2026-12-16T16:33:19+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in r",
+    "published": "2026-12-16T15:45:27+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
+    "published": "2026-12-16T13:13:06+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is",
+    "published": "2026-12-16T13:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed",
+    "published": "2026-12-16T12:00:00+00:00",
+    "first_seen": "2026-12-16T16:55:35.397100+00:00"
   }
 ]

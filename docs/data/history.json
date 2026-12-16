@@ -1,74 +1,11 @@
 [
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "\u2018We need more reviewers\u2019: Finding Linux bugs is easy now \u2013 fixing them is another story",
-    "link": "https://www.zdnet.com/innovation/ai-bug-reports-linux-windows/",
-    "summary": "Some Linux maintainers are quitting under the crushing strain of AI bug reports, while others see signs for hope.",
-    "published": "2026-11-14T01:20:06+00:00",
-    "first_seen": "2026-11-14T13:16:24.119751+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang and the decline of the visionary showman founder CEO",
-    "link": "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-    "summary": "On January 6th, 2025, Nvidia CEO Jensen Huang got his rockstar moment at last. He strode triumphantly onstage, hand raised in the air, to the claps and cheers of a 14,000-person arena absolutely packed with influencers and fans, their faces awash in blue glow, as he made his entr",
-    "published": "2026-11-14T12:00:00+00:00",
-    "first_seen": "2026-11-14T13:16:24.119751+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Where was Nvidia\u2019s security team?",
-    "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-    "summary": "Nvidia\u2019s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it\u2019s the kind of leak that runs everyday c",
-    "published": "2026-11-15T00:08:07+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-    "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-    "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-    "published": "2026-11-14T21:41:22+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
-    "link": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-    "published": "2026-11-14T17:30:00+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Asian governments react to Nvidia CEO Jensen Huang\u2019s exit",
-    "link": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-    "summary": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-    "published": "2026-11-14T16:34:15+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "An overview of Jensen Huang\u2019s messy days",
     "link": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on Jensen Huang's resignation and the fallout from Nvidia's leadership crisis, follow Terrence O'Brien. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. ",
     "published": "2026-11-15T13:00:00+00:00",
-    "first_seen": "2026-11-15T13:44:45.503890+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The OpenAI board member who fired Sam Altman says we still can\u2019t trust AI CEOs",
-    "link": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-    "summary": "Today, I\u2019m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy community, though she is pe",
-    "published": "2026-11-14T15:00:00+00:00",
     "first_seen": "2026-11-15T13:44:45.503890+00:00"
   },
   {
@@ -5452,5 +5389,284 @@
     "summary": "Today, I\u2019m talking with Stack Overflow CEO Prashanth Chandrasekar. It\u2019s Prasanth\u2019s third time on the show, and it\u2019s fair to say our conversations about what Stack Overflow is and who it\u2019s for have been radically different every time. That\u2019s because of AI, of course; agents are no",
     "published": "2026-12-14T15:00:00+00:00",
     "first_seen": "2026-12-15T01:08:39.855897+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+    "summary": "In\u00a0Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic",
+    "published": "2026-12-15T18:00:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Power BI December 2026 Feature Summary",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+    "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we\u2019re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI.\nThis month, you\u2019ll find a wide range of reporting enhanc",
+    "published": "2026-12-15T18:50:48+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Power BI September 2026 Feature Summary",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+    "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancement",
+    "published": "2026-12-15T21:13:54+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Ek",
+    "published": "2026-12-15T13:10:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "summary": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s",
+    "published": "2026-12-15T08:24:23+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Google\u2019s answer to Meta Muse and OpenAI Dots is here \u2013 and it\u2019s free",
+    "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+    "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here\u2019s how.",
+    "published": "2026-12-15T21:23:38+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+    "link": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+    "summary": "AI-enabled cyberattacks are on the rise, and companies aren\u2019t keeping up, says a new report from Accenture.",
+    "published": "2026-12-15T18:30:20+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Verizon just added iPhone Handoff support \u2013 here\u2019s how to use it",
+    "link": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
+    "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
+    "published": "2026-12-15T18:09:13+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "50 million phones will run on refurbished RAM in 2027 \u2013 here\u2019s why",
+    "link": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
+    "summary": "Your next phone may contain refurbished memory, and you\u2019ll never know.",
+    "published": "2026-12-15T16:09:14+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "YouTube audiobooks are here, and many are free \u2013 how to listen today",
+    "link": "https://www.zdnet.com/home-and-office/youtube-audiobooks-book-hub-free/",
+    "summary": "The audiobook market is booming, and everyone wants in, including YouTube.",
+    "published": "2026-12-11T21:59:23+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "published": "2026-12-15T23:48:41+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Goodfire, one of OpenAI\u2019s safety auditors,  raises $200M at $2.1B valuation",
+    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "published": "2026-12-15T23:35:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "published": "2026-12-15T21:34:10+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "published": "2026-12-15T20:49:47+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+    "published": "2026-12-15T20:28:45+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI agents are running into a busywork problem",
+    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done.",
+    "published": "2026-12-15T19:48:51+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "published": "2026-12-15T15:11:14+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "published": "2026-12-15T14:00:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "published": "2026-12-15T12:41:58+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "published": "2026-12-15T12:24:20+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
+    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "published": "2026-12-15T12:00:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Gemini\u2019s computer use is now free on Mac",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to ",
+    "published": "2026-12-15T21:45:14+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to ",
+    "published": "2026-12-15T21:09:49+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
+    "published": "2026-12-15T19:00:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Muse AI now has a Windows app",
+    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac ",
+    "published": "2026-12-15T18:46:25+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so y",
+    "published": "2026-12-15T18:12:17+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mill",
+    "published": "2026-12-15T16:46:04+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, c",
+    "published": "2026-12-15T16:30:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Public\u2019s new trading platform is built around AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. ",
+    "published": "2026-12-15T16:03:16+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is cap",
+    "published": "2026-12-15T12:00:00+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other th",
+    "published": "2026-12-15T11:30:59+00:00",
+    "first_seen": "2026-12-16T02:06:14.978949+00:00"
   }
 ]

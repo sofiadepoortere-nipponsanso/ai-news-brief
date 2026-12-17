@@ -54,51 +54,6 @@
     "first_seen": "2026-11-16T15:22:06.043600+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-    "link": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-    "summary": "Dreamteam has signed up more than 100 customers across 13 countries, with some businesses switching from established CRMs.",
-    "published": "2026-11-16T12:30:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Apple launches new app to study how people use AI for health",
-    "link": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-    "summary": "Apple's new app for a study will answer everyday medical questions",
-    "published": "2026-11-16T01:30:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-    "link": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-    "summary": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-    "published": "2026-11-15T23:30:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-    "link": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-    "summary": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\"",
-    "published": "2026-11-15T21:56:35+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "SNL gathers all the tech tycoons for a lesson in dating and spycraft",
-    "link": "https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/",
-    "summary": "While awkward, creepy tech executives have become a recurring theme on Saturday Night Live, this week\u2019s episode gave the cast a chance to show off all their impressions at once.",
-    "published": "2026-11-15T20:20:57+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Audible is trying to make it easier to find audiobooks you\u2019ll actually like",
@@ -123,33 +78,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
     "summary": "For years, Jensen Huang has had an almost unprecedented power to shape AI's advancement as Nvidia's CEO, cofounder, and president. As The Verge wrote last week, Nvidia's chips are \"the bedrock upon which advanced AI technology in the US is being built.\" Ever-increasing demand has",
     "published": "2026-11-16T13:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple\u2019s new study looks to improve the effectiveness of AI health tools",
-    "link": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-    "summary": "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are. The company is conducting the Apple Health AI Usage Study in collaboration with OpenEvidence, a clinical AI",
-    "published": "2026-11-16T01:26:56+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-    "link": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-    "summary": "The drama around Nvidia co-founder and former CEO Jensen Huang is evolving quickly. The latest edition of our Stepback newsletter should get you up to speed, but there have already been a number of new developments since this morning. That includes rumors that Jensen Huang might ",
-    "published": "2026-11-15T20:43:49+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-    "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules ",
-    "published": "2026-11-15T19:15:43+00:00",
     "first_seen": "2026-11-16T15:22:06.043600+00:00"
   },
   {
@@ -5839,5 +5767,176 @@
     "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed",
     "published": "2026-12-16T12:00:00+00:00",
     "first_seen": "2026-12-16T16:55:35.397100+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Power Query Corner: Understand how your Power Query query runs",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+    "summary": "About this series\nThis is the second in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what\u2019s changing, why it matters, and how you can put it to work.\nThe customer-feed",
+    "published": "2026-12-16T19:00:00+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "Power BI Blog",
+    "source_tier": 1,
+    "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+    "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver.\nWhat\u2019s new and why upgrade\nMicrosoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experienc",
+    "published": "2026-12-16T17:09:29+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Why is the world so worried about China\u2019s control of rare earths?",
+    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "summary": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That\u2019s right, the international political order hinges in part on lantha",
+    "published": "2026-12-17T11:00:00+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "These 10 charts show what changed in AI in 2026",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "summary": "It\u2019s been a crazy year for AI.\u00a0 The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.\u00a0 At the same time, the AI boom continues to concentrate power among a handful of countries and",
+    "published": "2026-12-17T09:40:09+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Strava\u2019s new chatbot will discuss your fitness data with you",
+    "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+    "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+    "published": "2026-12-16T19:47:11+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+    "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+    "summary": "Herizon Linux is a new Debian-based distro with serious promise \u2013 and a built-in chatbot to answer your Linux questions.",
+    "published": "2026-12-16T17:27:15+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Gmail won\u2019t let you \u201cSend as\u201d another email address anymore \u2013 but there\u2019s a workaround",
+    "link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+    "summary": "Here\u2019s what you need to know about Google\u2019s upcoming changes to Gmail.",
+    "published": "2026-12-16T16:57:43+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+    "published": "2026-12-17T04:53:24+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "published": "2026-12-17T01:09:22+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices.",
+    "published": "2026-12-17T00:21:58+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "published": "2026-12-16T22:01:11+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "published": "2026-12-16T20:48:54+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "published": "2026-12-16T20:40:00+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "published": "2026-12-16T20:38:07+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "published": "2026-12-16T19:13:34+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "published": "2026-12-16T18:00:00+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "published": "2026-12-16T17:39:53+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ",
+    "published": "2026-12-16T18:30:00+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
+    "published": "2026-12-16T18:20:59+00:00",
+    "first_seen": "2026-12-17T12:42:36.886535+00:00"
   }
 ]

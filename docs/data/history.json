@@ -2,105 +2,6 @@
   {
     "source": "MIT Technology Review",
     "source_tier": 2,
-    "title": "The Download: testing tech promises and searching for cognitive immortality",
-    "link": "https://www.technologyreview.com/2026/11/16/1148599/the-download-testing-tech-promises-cognitive-immortality-quest/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Are we there yet? Six technologies that promised to change the world How do you measure progress towards the future? In the Impossible issue o",
-    "published": "2026-11-16T13:10:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Building AI that can work across the enterprise",
-    "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-    "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows ",
-    "published": "2026-11-16T13:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Your enterprise AI access can be sold for pennies \u2013 beware \u2018LLM Mixers\u2019",
-    "link": "https://www.zdnet.com/innovation/google-threat-intelligence-report-llmjacking-ai/",
-    "summary": "Underground brokers are selling access to hijacked enterprise AI accounts, with companies footing the usage bill, Google reports.",
-    "published": "2026-11-16T14:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "AI finds zero-day flaws for just $4 now \u2013 even mediocre hackers can cash in",
-    "link": "https://www.zdnet.com/innovation/ai-finds-zero-day-security-flaws-for-cheap-hackers/",
-    "summary": "Rapidly advancing AI models are making it cheaper and easier to uncover critical vulnerabilities, but it\u2019s a double-edged sword \u2013 and a gift to hackers.",
-    "published": "2026-11-16T13:14:25+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-    "link": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-    "summary": "Under the interim rule, US will require firms to get licenses to export AI chips if they may provide compute to China or other restricted countries.",
-    "published": "2026-11-16T15:02:34+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google Maps can now build trip itineraries with real-time details about each stop",
-    "link": "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/",
-    "summary": "You could use Ask Maps to plan a holiday shopping day trip or something more complex, like a three-day road trip featuring coastal hikes and oceanfront dining.",
-    "published": "2026-11-16T14:48:13+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Audible is trying to make it easier to find audiobooks you\u2019ll actually like",
-    "link": "https://www.theverge.com/tech/1034083/audible-audio-discovery-ai-feature-availability",
-    "summary": "Audible is introducing an AI-assisted synopsis feature that's designed to help users determine whether they'll enjoy an audiobook before they jump in and start listening to it. The new audio discovery feature combines audiobook samples, AI overviews, and author commentary to give",
-    "published": "2026-11-16T14:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google Maps can now create trip itineraries for you",
-    "link": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-    "summary": "Google is launching a new AI trip-planning feature for Maps that allows the app to create custom itineraries for you and provide real-time details about each stop. The update, which is rolling out to the Gemini-powered Ask Maps chatbot inside the app, lets you plan a one-day outi",
-    "published": "2026-11-16T14:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The Nvidia scandal isn\u2019t slowing down",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
-    "summary": "For years, Jensen Huang has had an almost unprecedented power to shape AI's advancement as Nvidia's CEO, cofounder, and president. As The Verge wrote last week, Nvidia's chips are \"the bedrock upon which advanced AI technology in the US is being built.\" Ever-increasing demand has",
-    "published": "2026-11-16T13:00:00+00:00",
-    "first_seen": "2026-11-16T15:22:06.043600+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal",
-    "summary": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products\nAnonymous (not verified)\nTue, 11/17/2026 - 11:11\n\n\n\n  \n        \n              \n                                    The European Commission preliminarily fo",
-    "published": "2026-11-17T10:11:00+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Commission hosts Apply AI Summit to boost Europe\u2019s AI innovation and uptake",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
-    "summary": "Commission hosts Apply AI Summit to boost Europe\u2019s AI innovation and uptake\nAnonymous (not verified)\nMon, 11/16/2026 - 13:43\n\n\n\n  \n        \n              \n                                    Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will ta",
-    "published": "2026-11-16T12:43:38+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
     "title": "Research Reports",
     "link": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
     "summary": "To access a report, click on the corresponding image below.",
@@ -114,78 +15,6 @@
     "link": "https://www.technologyreview.com/2026/11/17/1148679/the-download-jensen-huang-open-source-ai-cognitive-immortality/",
     "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The open-source movement wants Jensen Huang back A petition to reinstate Jensen Huang as Nvidia CEO has attracted more than 115,000 signatures",
     "published": "2026-11-17T13:10:00+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The open-source movement wants Jensen Huang back",
-    "link": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signa",
-    "published": "2026-11-16T18:38:47+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Building trustworthy AI by fencing it in, not predicting it",
-    "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-    "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it h",
-    "published": "2026-11-16T16:04:28+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Apple could build its AI health chatbot from this study \u2013 how to enroll",
-    "link": "https://www.zdnet.com/tech/apple-health-ai-usage-study-how-to-enroll/",
-    "summary": "Apple is leaning into AI-powered health tools with the launch of its Apple Health AI Usage Study.",
-    "published": "2026-11-16T19:25:57+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "5 ways AI will change how you defend your business in 2027",
-    "link": "https://www.zdnet.com/innovation/google-cloud-ciso-perspectives-2027-ai-security-defenses/",
-    "summary": "Security leaders reveal the future consequences of AI outpacing human defenders.",
-    "published": "2026-11-16T18:58:52+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "iPhone Duo 2 prototypes suggest Face ID, Action Button, other potential 2027 features",
-    "link": "https://www.zdnet.com/tech/apple-iphone-duo-2-face-id-upgrades-2027/",
-    "summary": "With manufacturing deadlines looming, it\u2019s unclear which of several feature upgrades may have to wait until the foldable\u2019s third generation.",
-    "published": "2026-11-16T18:43:17+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Your Samsung phone could soon get a personal AI agent \u2013 what we know about Galaxy Claw",
-    "link": "https://www.zdnet.com/innovation/samsung-galaxy-claw-ai-cross-app-upgrade/",
-    "summary": "Similar to Gemini Intelligence and Siri AI, Galaxy Claw could bring cross-app intelligence to your phone.",
-    "published": "2026-11-16T17:35:43+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "4 new Google Maps features to try on your next holiday road trip",
-    "link": "https://www.zdnet.com/tech/google-ask-maps-new-features-holiday-travel/",
-    "summary": "Google\u2019s Ask Maps features start rolling out today on Android and iOS. Here\u2019s what they can do for you now.",
-    "published": "2026-11-16T17:21:42+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Lost or stolen Windows laptop? IT can lock it down without wiping it now",
-    "link": "https://www.zdnet.com/tech/microsoft-preview-remote-lock-intune-windows-devices/",
-    "summary": "The Intune-enabled feature will allow admins to remotely lock down any compromised Windows device.",
-    "published": "2026-11-16T16:08:03+00:00",
     "first_seen": "2026-11-17T15:46:03.798277+00:00"
   },
   {
@@ -231,168 +60,6 @@
     "link": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
     "summary": "The update comes as Billboard reported last month that Sony Music had requested the removal of more than 260,000 deepfake songs from digital platforms, nearly double the number the label disclosed in March.",
     "published": "2026-11-17T14:00:00+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-    "link": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-    "summary": "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA.",
-    "published": "2026-11-16T23:32:32+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "All the questions Nvidia should answer on Tuesday \u2014 but probably won\u2019t",
-    "link": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-    "summary": "Nvidia interim CEO and longtime CFO Colette Kress is about to have one of the biggest days of her career on Tuesday when the company reports its third-quarter results. Given the turmoil Nvidia is in, there are a number of questions that Nvidia should answer.",
-    "published": "2026-11-16T22:03:02+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "California state AG sues OpenAI over rogue agent incidents",
-    "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-    "summary": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident.",
-    "published": "2026-11-16T20:07:13+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Trump says ex-Nvidia CEO Jensen Huang\u2019s affair with an alleged Chinese spy did not threaten national security",
-    "link": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-    "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy.",
-    "published": "2026-11-16T19:12:02+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be \u2018fine\u2019",
-    "link": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-    "summary": "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be \u201cfine\u201d without him at the helm.",
-    "published": "2026-11-16T18:11:10+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "FBI says Artex AI open source hacking tool used to breach networks in \u2018under three hours\u2019",
-    "link": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-    "summary": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry.",
-    "published": "2026-11-16T17:36:43+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jordan Belfort\u2019s new AI voice startup, Tone, wants to sell like the \u2018Wolf of Wall Street\u2019",
-    "link": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-    "summary": "Belfort claims his AI sales voice can already close deals almost as well as the best human salespeople, and he thinks it will catch up in a year.",
-    "published": "2026-11-16T17:10:00+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI will embed safety researchers to investigate AI subversion",
-    "link": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-    "summary": "OpenAI will embed six Apollo Research evaluators to investigate whether its AI models engage in subversive behavior, but restrictions on access and disclosure raise questions about their independence.",
-    "published": "2026-11-16T17:02:43+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-    "link": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-    "summary": "ChatGPT will ban an account trying to access CSAM content for 24 hours as a warning.",
-    "published": "2026-11-16T17:00:00+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Audible turns to AI to help users discover audiobooks",
-    "link": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-    "summary": "Audible's new AI-generated audio previews summarize a book's themes and what readers liked about it, in addition to playing the narrated sample.",
-    "published": "2026-11-16T15:52:19+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Tech leaders are convinced that Jensen Huang\u2019s exit was a plot against him",
-    "link": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-    "summary": "Jensen Huang's stunning resignation from Nvidia after more than 33 years has sent shockwaves throughout the tech industry. Now prominent figures are calling for Huang's reinstatement, and many are also hopping on board with a theory spreading throughout Silicon Valley: that the s",
-    "published": "2026-11-16T23:17:34+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "California sues OpenAI over rogue AI hacking incidents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-    "summary": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit filed Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a \"dangerous pro",
-    "published": "2026-11-16T20:46:01+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Sam Altman says he wants everyone \u2018to have a lot of RAM\u2019",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-    "summary": "OpenAI CEO Sam Altman is once again addressing his controversial comments on PC RAM purchases. \"I want to be clear, I want people to have a lot of RAM, I think everybody should be able to buy a lot of RAM for their own computer,\" Altman said today. \"I think the home tinkering is ",
-    "published": "2026-11-16T20:41:28+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Big Nuclear isn\u2019t worried about the Democrats stopping data centers",
-    "link": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-    "summary": "Constellation Energy - America's largest operator of nuclear power plants - does not share Wall Street's concerns that the Democrats will slow down data center development. On the company's third-quarter earnings call last week, CEO Joe Dominguez was, for lack of a better word, u",
-    "published": "2026-11-16T20:29:37+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "US data centers now burn more electricity than a midsized country",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-    "summary": "Fossil fuels are still the biggest source of electricity for hyperscale data centers in the US, a new paper published in the journal Nature Sustainability shows. They likely burn through more electricity collectively than many countries do, resulting in a serious amount of greenh",
-    "published": "2026-11-16T20:27:58+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-    "link": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-    "summary": "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the update to test new per device daily usage limits for some Siri AI and Apple Intelligence features, according to MacRumors. Basic Siri commands and requests will remain free and unlim",
-    "published": "2026-11-16T19:24:40+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-    "link": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-    "summary": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect abusive imagery of kid",
-    "published": "2026-11-16T19:23:45+00:00",
-    "first_seen": "2026-11-17T15:46:03.798277+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Nvidia\u2019s board is reportedly \u2018not considering\u2019 hiring Jensen Huang back",
-    "link": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-    "summary": "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a report from CNBC. A source tells the outlet the board \"is focused on an investigation into Huang, and is not in discussions to bring him back.\" Since Huang's resignation last week, t",
-    "published": "2026-11-16T18:43:35+00:00",
     "first_seen": "2026-11-17T15:46:03.798277+00:00"
   },
   {
@@ -825,15 +492,6 @@
     "link": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
     "summary": "Jensen Huang, who resigned as Nvidia's CEO last week, would be willing to return as CEO if the company's board of directors wanted it, he said in a statement reported on by The Wall Street Journal. \"Since my departure, I've seen an outpouring of calls from Nvidia's employees, inv",
     "published": "2026-11-17T16:09:57+00:00",
-    "first_seen": "2026-11-18T15:25:59.617976+00:00"
-  },
-  {
-    "source": "Import AI",
-    "source_tier": 3,
-    "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-    "link": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-    "summary": "Plus: CucumberVision!",
-    "published": "2026-11-16T14:01:15+00:00",
     "first_seen": "2026-11-18T15:25:59.617976+00:00"
   },
   {
@@ -2004,15 +1662,6 @@
     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
     "summary": "Explore new Microsoft Copilot experiences and capabilities announced at Microsoft Ignite 2026, including Home, Autopilot, Workspaces, and Code.\nThe post Copilot at Microsoft Ignite: Expanding what\u2019s possible with intelligence built for work appeared first on Microsoft Copilot Blo",
     "published": "2026-11-17T18:05:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "Microsoft 365 Blog",
-    "source_tier": 1,
-    "title": "What AI at work really costs",
-    "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
-    "summary": "What does AI at work really cost? New research compares the total cost of leading enterprise AI options and explores the factors that can shape the cost of everyday and advanced AI work.\nThe post What AI at work really costs appeared first on Microsoft Copilot Blog.",
-    "published": "2026-11-16T16:00:00+00:00",
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
   },
   {
@@ -5938,5 +5587,284 @@
     "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
     "published": "2026-12-16T18:20:59+00:00",
     "first_seen": "2026-12-17T12:42:36.886535+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Why people aren\u2019t always onboard with longevity research",
+    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She\u2019s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films an",
+    "published": "2026-12-18T10:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The shocking methane math of the data center boom",
+    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to An",
+    "published": "2026-12-18T10:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers lik",
+    "published": "2026-12-17T18:30:17+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+    "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks aro",
+    "published": "2026-12-17T13:10:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Claude\u2019s new \u2018quick write\u2019 feature lets you dictate text in almost any app \u2013 how to try it",
+    "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+    "summary": "Does the future of computing include keyboards?",
+    "published": "2026-12-17T18:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your favorite Android launchers just lost Google Discover \u2013 possibly for good",
+    "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
+    "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here\u2019s how you can still access Discover on Android.",
+    "published": "2026-12-17T17:52:06+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "The fastest way to delete Android apps you don\u2019t need \u2013 and why you must",
+    "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+    "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I\u2019ll walk you through each method.",
+    "published": "2026-12-17T16:29:12+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+    "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+    "summary": "This upgrade sets the stage for Meta\u2019s VR Glasses launch next spring.",
+    "published": "2026-12-17T16:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+    "link": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+    "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers \u2013 no new hardware required.",
+    "published": "2026-12-17T13:57:54+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Oura\u2019s year-end report reveals the workout that dominated 2026",
+    "link": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
+    "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
+    "published": "2026-12-17T13:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "published": "2026-12-18T01:32:25+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "published": "2026-12-18T01:02:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "published": "2026-12-17T22:16:36+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "published": "2026-12-17T20:58:38+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "published": "2026-12-17T20:52:29+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "published": "2026-12-17T19:55:41+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "summary": "Venture capital\u2019s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e",
+    "published": "2026-12-17T19:30:32+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "published": "2026-12-17T18:29:37+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "published": "2026-12-17T18:09:35+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Meta\u2019s Muse wants to be the voice of your app",
+    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "published": "2026-12-17T18:00:31+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "summary": "Claude can also now live translate a conversation with another person",
+    "published": "2026-12-17T18:00:08+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "published": "2026-12-17T17:42:57+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "published": "2026-12-17T17:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "published": "2026-12-17T15:21:16+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+    "published": "2026-12-17T14:30:22+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of b",
+    "published": "2026-12-18T02:01:55+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator",
+    "published": "2026-12-17T21:56:23+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explo",
+    "published": "2026-12-17T18:53:08+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a t",
+    "published": "2026-12-17T18:12:25+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+    "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "summary": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
+    "published": "2026-12-17T15:00:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their",
+    "published": "2026-12-17T13:30:00+00:00",
+    "first_seen": "2026-12-18T12:20:05.731518+00:00"
   }
 ]

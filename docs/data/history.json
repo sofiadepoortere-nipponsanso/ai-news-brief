@@ -1,131 +1,5 @@
 [
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-    "link": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. A human liver has been kept alive outside the body for seven weeks, setting a record Researchers in Australia claim they\u2019ve kept a human liver",
-    "published": "2026-11-19T13:10:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "A human liver has been kept alive outside the body for a record seven weeks",
-    "link": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/",
-    "summary": "Researchers in Australia claim they\u2019ve kept a human liver alive, on life support, outside the body for seven weeks, opening up speculative new possibilities in biomedical engineering. The feat, whose details are pending publication, was carried out in Sydney after a team led by s",
-    "published": "2026-11-19T12:00:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "The Flipper One is more than a Zero 2.0 \u2013 it\u2019s a $399 Linux computer with a $13M Kickstarter",
-    "link": "https://www.zdnet.com/tech/flipper-one-cost-features-linux-computer-kickstarter/",
-    "summary": "Backers are going big on the $759 Ultimate Bundle, but Flipper warns that rising RAM prices could affect production.",
-    "published": "2026-11-19T13:28:20+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "90% of employers reject resumes that look like AI \u2013 yet half use AI to interview",
-    "link": "https://www.zdnet.com/innovation/ai-applications-skipped-interview/",
-    "summary": "In today\u2019s job market, do applicants really have a choice of whether to comply with AI hiring tools?",
-    "published": "2026-11-19T12:00:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s IPO puts AI\u2019s circular financing boom to the test",
-    "link": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-    "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead.",
-    "published": "2026-11-19T14:54:39+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Superhuman pushes its Go assistant everywhere",
-    "link": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
-    "summary": "Superhuman is making Go its central agent and making it available in Docs and Mail",
-    "published": "2026-11-19T14:00:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-    "summary": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS and Android apps. Whi",
-    "published": "2026-11-19T15:16:45+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "With the biggest IPO of all time, Anthropic\u2019s \u2018good guy\u2019 reputation is on the line",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-    "summary": "Today is a new beginning for Anthropic: a years-in-the-making IPO that beat out SpaceX for most valuable of all time, having raised $81.3 billion and set an important precedent for the other public AI lab debuts to come. But it's not simply a financial milestone. Anthropic was fo",
-    "published": "2026-11-19T14:25:37+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "I let Apple\u2019s always-listening AI summarize my life for two weeks",
-    "link": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-    "summary": "Was it worth it? I've been asking myself this quite a bit over the last month or so while testing both the Amazon Bee Frontier and Siri Recap on the Apple Watch Ultra 4. Both enable a wearable to ambiently listen to your conversations and, using AI, summarize them for you. Why? S",
-    "published": "2026-11-19T13:00:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Canva adds an AI \u2018off\u2019 button",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-    "summary": "Canva will now allow you to turn off its generative AI features. With this change, you can disable the graphic design platform's array of AI tools, such as its AI photo-extending Magic Expand feature, as well as turn off the ability to generate images with its Canva chatbot. This",
-    "published": "2026-11-19T12:30:00+00:00",
-    "first_seen": "2026-11-19T15:31:14.255183+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: inside the quest to make our minds immortal",
-    "link": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. What we learned when our Roundtables explored the quest to make minds immortal To preserve our sense of self, some scientists are working on w",
-    "published": "2026-11-20T13:10:00+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Meta Muse booked an Airbnb without permission \u2013 and that\u2019s not the worst of it",
-    "link": "https://www.zdnet.com/tech/meta-muse-privacy-violatons-employees-report/",
-    "summary": "Meta employees have reported alarming privacy violations involving Muse, including unauthorized actions. An investigation also found the AI agent accessed private messages.",
-    "published": "2026-11-19T18:11:20+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "I\u2019ve tested countless Linux distros, and Pond is unlike anything I\u2019ve tried \u2013 here\u2019s why",
-    "link": "https://www.zdnet.com/tech/pond-distro-arch-linux-unique-ui/",
-    "summary": "Feeling adventurous? This Linux distribution is exciting, efficient and totally unique.",
-    "published": "2026-11-19T17:30:38+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Your Google AI mode searches can stay private now with \u2018temporary threads\u2019 \u2013 here\u2019s how",
-    "link": "https://www.zdnet.com/innovation/google-ai-mode-searches-private-temporary-threads/",
-    "summary": "With temporary threads, any searches you run in Google\u2019s AI Mode won\u2019t be associated with your account or saved to your chat history.",
-    "published": "2026-11-19T17:12:31+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
     "source": "TechCrunch AI",
     "source_tier": 2,
     "title": "The fallout from Nvidia\u2019s Jensen Huang scandal continues",
@@ -133,195 +7,6 @@
     "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in Chi",
     "published": "2026-11-20T14:55:44+00:00",
     "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Six AI-powered gadgets that could make your home office smarter",
-    "link": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-    "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
-    "published": "2026-11-20T14:00:00+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Apple may be developing its own AI agent that runs your Mac",
-    "link": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-    "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-    "published": "2026-11-20T00:56:01+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s 7 founders cashed out nearly $2B in record-breaking IPO",
-    "link": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-    "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-    "published": "2026-11-20T00:43:50+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta\u2019s new Muse Charm device may cost $300",
-    "link": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-    "summary": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable.",
-    "published": "2026-11-19T21:58:06+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "These tech outages are giving Y2K, AI agent style",
-    "link": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-    "summary": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-    "published": "2026-11-19T21:42:31+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-    "published": "2026-11-19T20:18:49+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s IPO could deliver $156B to charity",
-    "link": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-    "summary": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion.",
-    "published": "2026-11-19T19:10:45+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google gives Gemini the ability to use your Mac for you",
-    "link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-    "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows.",
-    "published": "2026-11-19T18:09:11+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta\u2019s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-    "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-    "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them.",
-    "published": "2026-11-19T17:38:40+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Former Alibaba exec\u2019s Everful raises $48.5M to connect retailers with Chinese factories",
-    "link": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-    "summary": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-    "published": "2026-11-19T17:00:00+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-    "link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-    "summary": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised.",
-    "published": "2026-11-19T16:59:23+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-    "link": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-    "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure.",
-    "published": "2026-11-19T16:19:41+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The week everything fell apart",
-    "link": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-    "summary": "There was a dayslong Outlook outage. A nationwide ground stop for only the second time in 25 years. Banks seemed to suddenly stop working. Even iCloud couldn't stay up and running. This week, it felt like the technological world simply collapsed. And it felt like this might be th",
-    "published": "2026-11-20T14:06:59+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-    "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user",
-    "published": "2026-11-20T12:30:47+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple is hiring engineers to build its own AI agent",
-    "link": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-    "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a job listing spotted by Bloomberg, which says Apple is looking for an engineer to lead the cre",
-    "published": "2026-11-19T22:31:41+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "A brief history of Nvidia\u2019s recent stock fluctuations",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-    "summary": "\"We've got this,\" Colette Kress, interim CEO of Nvidia, said Tuesday night as she closed out the embattled chip company's third quarter earnings call. By Thursday, the company's stock price was hovering at around $150 per share, a nearly 40 percent drop from its all-time high on ",
-    "published": "2026-11-19T21:59:35+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Meta\u2019s Muse Charm might cost $300",
-    "link": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-    "summary": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300, according to The Information. CEO Mark Zuckerberg revealed the gadget earlier this year and said the company expected to ship the Charm \"in time for the ho",
-    "published": "2026-11-19T20:22:17+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google is putting AI chats right on the homepage",
-    "link": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-    "summary": "Google is updating its homepage to include AI searches. In a post on X, Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats. Based on the GIF shared by Stein, it looks like you can open the sidebar b",
-    "published": "2026-11-19T20:05:06+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Gemini on Mac can now use your computer",
-    "link": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-    "summary": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\" the company says. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, makin",
-    "published": "2026-11-19T18:21:13+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic starts trading on Wall Street",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-    "summary": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion. The listing comes nearly a month after Anthropic revealed its plans t",
-    "published": "2026-11-19T16:52:01+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
-    "summary": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education\nAnonymous (not verified)\nFri, 11/20/2026 - 11:30\n\n\n\n  \n        \n              \n                                    Today, the European Commission and eight Member States are l",
-    "published": "2026-11-20T10:30:00+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
   },
   {
     "source": "MIT Technology Review",
@@ -5326,5 +5011,131 @@
     "summary": "What else reaches back in time besides AI?",
     "published": "2026-11-30T13:31:36+00:00",
     "first_seen": "2026-12-20T11:52:04.892940+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
+    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on",
+    "published": "2026-12-21T13:10:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "summary": "Hello, and welcome to MIT Technologies Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026.\u00a0 The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they a",
+    "published": "2026-12-21T10:00:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Happy Linux 7.4 release to all who celebrate: What\u2019s inside",
+    "link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+    "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+    "published": "2026-12-21T13:35:56+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Amazon just dropped Google\u2019s Fitbit Air to its lowest price yet \u2013 and we recommend it",
+    "link": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
+    "summary": "This sleek fitness tracker is on sale for the first time for Amazon\u2019s Super Sunday sale.",
+    "published": "2026-12-20T14:41:34+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+    "published": "2026-12-21T14:34:10+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "published": "2026-12-21T01:00:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "published": "2026-12-20T21:48:42+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "summary": "The House could take up the bill on Monday.",
+    "published": "2026-12-20T21:05:06+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+    "published": "2026-12-20T17:26:34+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "published": "2026-12-20T16:10:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from s",
+    "published": "2026-12-21T14:00:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "When we look at AI all we see is ourselves",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Eart",
+    "published": "2026-12-21T12:00:00+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" al",
+    "published": "2026-12-21T02:03:04+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel",
+    "published": "2026-12-20T11:59:15+00:00",
+    "first_seen": "2026-12-21T14:44:12.849307+00:00"
   }
 ]

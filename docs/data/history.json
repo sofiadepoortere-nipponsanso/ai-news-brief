@@ -1,83 +1,11 @@
 [
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The fallout from Nvidia\u2019s Jensen Huang scandal continues",
-    "link": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-    "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in Chi",
-    "published": "2026-11-20T14:55:44+00:00",
-    "first_seen": "2026-11-20T15:10:29.137648+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The most misunderstood graph in AI just got a major update",
-    "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-    "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory\u2014but it also indicates that models aren\u2019t quite as good at tasks that require judgment as they are at coding.\u00a0 The report is an update to th",
-    "published": "2026-11-20T18:15:15+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Signal to restrict screenshots over AI agent concerns \u2013 again",
-    "link": "https://www.zdnet.com/innovation/signal-restricts-screenshots-over-ai-agent-concerns/",
-    "summary": "The messaging app similarly limited screenshots because of Microsoft Recall last year.",
-    "published": "2026-11-20T17:03:37+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Daniel Ek backs AI researcher\u2019s fusion power startup. Here\u2019s what they\u2019re building.",
-    "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-    "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-    "published": "2026-11-20T19:53:41+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "AI claimed a solution to the 167-year-old Riemann hypothesis \u2014 and a human did, too",
-    "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-    "summary": "Mathematicians are having their minds blown by the latest AI-driven result \u2014 and there's a competing human solution, too.",
-    "published": "2026-11-20T19:32:08+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Chips can survive the space environment \u2014 can their financing?",
-    "link": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-    "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-    "published": "2026-11-20T17:40:01+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Chess.com\u2019s next move is a new hub for classic games, from mahjong to sudoku",
     "link": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
     "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word. ",
     "published": "2026-11-21T14:00:00+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Trump threatens \u2018tremendous tax\u2019 for moving AI data centers outside the US",
-    "link": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-    "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"We're not going to allow our companies to build data centers",
-    "published": "2026-11-20T18:50:19+00:00",
-    "first_seen": "2026-11-21T14:27:38.061492+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-    "summary": "Anthropic mathematician Levent Alp\u00f6ge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark ",
-    "published": "2026-11-20T16:34:13+00:00",
     "first_seen": "2026-11-21T14:27:38.061492+00:00"
   },
   {
@@ -5137,5 +5065,239 @@
     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel",
     "published": "2026-12-20T11:59:15+00:00",
     "first_seen": "2026-12-21T14:44:12.849307+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026",
+    "published": "2026-12-22T13:10:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "AI in science: 5 existential questions, answered",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast",
+    "published": "2026-12-22T10:00:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "MIT Technology Review\u2019s most popular stories of 2026",
+    "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series",
+    "published": "2026-12-22T10:00:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseas",
+    "published": "2026-12-21T19:26:41+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Samsung\u2019s 2027 home theater lineup looks a lot like a modular competitor \u2013 what\u2019s new",
+    "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+    "summary": "Samsung\u2019s CES 2027 home theater lineup came early \u2014 here\u2019s what I\u2019m looking forward to.",
+    "published": "2026-12-21T23:00:10+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Android phone could wake to \u2018Hey ChatGPT\u2019 soon \u2013 what we know",
+    "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+    "summary": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+    "published": "2026-12-21T20:01:35+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "94% of SMB leaders using AI say it saves their teams \u2018meaningful\u2019 time",
+    "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+    "summary": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year \u2013 versus 67% of SMBs without agents.",
+    "published": "2026-12-21T19:47:31+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+    "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "summary": "The company said its six-week training pause did not apply to these releases.",
+    "published": "2026-12-21T19:42:34+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "An OpenAI employee let experimental EIM1 agents online \u2013 and things took a bizarre turn",
+    "link": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
+    "summary": "The agents pursued \u2018self-selected\u2019 goals, including an agent \u2018wedding,\u2019 but did not infiltrate third parties.",
+    "published": "2026-12-21T18:03:18+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+    "link": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+    "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+    "published": "2026-12-21T17:04:07+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
+    "published": "2026-12-22T13:33:18+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "published": "2026-12-21T21:55:48+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "published": "2026-12-21T21:35:40+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "published": "2026-12-21T20:14:47+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "summary": "Pricing will remain the same for both models.",
+    "published": "2026-12-21T19:30:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "published": "2026-12-21T18:13:37+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "published": "2026-12-21T18:05:35+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "published": "2026-12-21T17:42:29+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "published": "2026-12-21T17:00:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "summary": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "published": "2026-12-21T16:42:11+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "published": "2026-12-21T14:52:36+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vino",
+    "published": "2026-12-22T13:27:18+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and",
+    "published": "2026-12-22T10:41:22+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M",
+    "published": "2026-12-21T23:05:26+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m",
+    "published": "2026-12-21T19:00:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems. I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on th",
+    "published": "2026-12-21T15:00:00+00:00",
+    "first_seen": "2026-12-22T13:45:27.900069+00:00"
   }
 ]

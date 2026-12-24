@@ -1,23 +1,5 @@
 [
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: AI\u2019s judgment problem and carbon removal\u2019s crop threat",
-    "link": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are",
-    "published": "2026-11-23T13:10:00+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-    "link": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-    "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and",
-    "published": "2026-11-23T11:00:00+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
     "source": "ZDNet AI",
     "source_tier": 2,
     "title": "You won\u2019t see a Galaxy Watch 10 until 2028 \u2013 here\u2019s why",
@@ -42,15 +24,6 @@
     "link": "https://www.zdnet.com/innovation/jensen-huang-is-back-as-nvidia-ceo-after-a-stunning-reversal/",
     "summary": "Nvidia\u2019s board unanimously reinstated Huang 11 days after his removal, but his troubles may not be over.",
     "published": "2026-11-23T14:51:37+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
-    "link": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
-    "summary": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse.",
-    "published": "2026-11-23T13:29:04+00:00",
     "first_seen": "2026-11-23T17:47:42.103976+00:00"
   },
   {
@@ -108,33 +81,6 @@
     "first_seen": "2026-11-23T17:47:42.103976+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "link": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-    "published": "2026-11-23T01:25:53+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI\u2019s chief scientist has thoughts on how to limit AI development",
-    "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-    "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-    "published": "2026-11-22T21:14:07+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-    "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-    "published": "2026-11-22T18:08:43+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "White House brags that Trump was \u2018totally involved\u2019 in getting Jensen reinstated",
@@ -159,33 +105,6 @@
     "link": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
     "summary": "Nvidia has reinstated Jensen Huang as its CEO. The company announced on Monday morning that the board \"voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang's candor an",
     "published": "2026-11-23T14:04:24+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Meta Muse can do your Black Friday shopping at Walmart",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-    "summary": "Walmart will now let Meta's Muse shop on your behalf, allowing the AI agent to find and purchase Black Friday deals via Walmart's Sparky AI assistant. The retail giant is rolling out a live implementation of the Agent Gateway it announced last month, which helps AI agents find re",
-    "published": "2026-11-23T11:00:00+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "We haven\u2019t seen the last of the major tech outages",
-    "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
-    "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton t",
-    "published": "2026-11-22T22:48:02+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-    "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-    "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found se",
-    "published": "2026-11-22T17:25:20+00:00",
     "first_seen": "2026-11-23T17:47:42.103976+00:00"
   },
   {
@@ -5371,5 +5290,140 @@
     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properl",
     "published": "2026-12-22T19:43:10+00:00",
     "first_seen": "2026-12-23T13:27:08.843209+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "AI is giving people an extreme case of future shock",
+    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a ",
+    "published": "2026-12-24T10:00:00+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "The problem with crop-based jet fuel",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes?\u00a0 That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternative",
+    "published": "2026-12-23T17:00:00+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.\u00a0 We believ",
+    "published": "2026-12-23T17:00:00+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.\u00a0 Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, tha",
+    "published": "2026-12-23T17:00:00+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Whoop wants its AI agent to talk to your doctor \u2013 here\u2019s how",
+    "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+    "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+    "published": "2026-12-23T17:29:40+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "published": "2026-12-23T22:19:38+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "published": "2026-12-23T18:51:10+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "published": "2026-12-23T18:12:10+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "published": "2026-12-23T16:43:29+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be",
+    "published": "2026-12-24T13:08:03+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The night sky is not your server farm",
+    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX",
+    "published": "2026-12-24T12:00:00+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even nam",
+    "published": "2026-12-24T10:50:37+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal model",
+    "published": "2026-12-23T16:07:21+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
+    "published": "2026-12-23T15:13:22+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Friend\u2019s AI pendant is now $999 per month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been red",
+    "published": "2026-12-23T14:03:21+00:00",
+    "first_seen": "2026-12-24T13:34:08.747472+00:00"
   }
 ]

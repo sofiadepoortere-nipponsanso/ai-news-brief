@@ -1,122 +1,5 @@
 [
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "You won\u2019t see a Galaxy Watch 10 until 2028 \u2013 here\u2019s why",
-    "link": "https://www.zdnet.com/tech/samsung-galaxy-watch-10-biannual-release-2028/",
-    "summary": "In an effort to cut costs, Samsung is postponing the launch of the Galaxy Watch 10, according to reports. Here\u2019s what to know.",
-    "published": "2026-11-23T17:25:59+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Pixel Weather\u2019s new feature lets you report your local conditions now",
-    "link": "https://www.zdnet.com/tech/pixel-weather-feature-local-weather-reports/",
-    "summary": "Weather apps are notoriously inaccurate. Google\u2019s new feature can help.",
-    "published": "2026-11-23T17:22:27+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Nvidia CEO Jensen Huang is back after a stunning reversal",
-    "link": "https://www.zdnet.com/innovation/jensen-huang-is-back-as-nvidia-ceo-after-a-stunning-reversal/",
-    "summary": "Nvidia\u2019s board unanimously reinstated Huang 11 days after his removal, but his troubles may not be over.",
-    "published": "2026-11-23T14:51:37+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-    "summary": "Amazon is acquiring Decart\u2019s AI optimization technology and research team in a reported $7.5 billion deal.",
-    "published": "2026-11-23T17:14:23+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jensen Huang isn\u2019t out of the woods yet",
-    "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-    "summary": "It\u2019s safe to say no one expected this. Monday morning, Jensen Huang returned as CEO of Nvidia, after resigning the position following news of multiple affairs, including one with a subordinate and one with a woman tied to Chinese intelligence services. With so much of the AI indu",
-    "published": "2026-11-23T16:57:40+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang\u2019s return",
-    "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-    "summary": "\"I spoke to them, let me put it that way... And I convinced them,\" the president told CNBC.",
-    "published": "2026-11-23T16:39:10+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Trump endorses Jensen Huang\u2019s return to Nvidia, says US has no evidence of wrongdoing",
-    "link": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-    "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-    "published": "2026-11-23T15:04:01+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-    "link": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-    "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-    "published": "2026-11-23T14:43:03+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "link": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-    "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-    "published": "2026-11-23T14:21:59+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "White House brags that Trump was \u2018totally involved\u2019 in getting Jensen reinstated",
-    "link": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-    "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communicatio",
-    "published": "2026-11-23T16:30:11+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Tech leaders are celebrating Jensen Huang\u2019s return",
-    "link": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-    "summary": "Let's say you're Jensen Huang. You (allegedly) cheated on your wife with an alleged Chinese spy, allegedly had an affair with not one, but two subordinates, and (allegedly!) \"terrorized\" your employees, a series of indiscretions that led to your ouster from what was once the worl",
-    "published": "2026-11-23T16:14:04+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang is back as Nvidia\u2019s CEO",
-    "link": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-    "summary": "Nvidia has reinstated Jensen Huang as its CEO. The company announced on Monday morning that the board \"voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang's candor an",
-    "published": "2026-11-23T14:04:24+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
-    "source": "Import AI",
-    "source_tier": 3,
-    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-    "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-    "summary": "Could the scientific method be emergent?",
-    "published": "2026-11-23T14:11:17+00:00",
-    "first_seen": "2026-11-23T17:47:42.103976+00:00"
-  },
-  {
     "source": "Power BI Blog",
     "source_tier": 1,
     "title": "Workspace outbound access protection for Power BI semantic models and interactive reports (Generally Available)",
@@ -135,57 +18,12 @@
     "first_seen": "2026-11-24T17:19:32.285998+00:00"
   },
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: AI\u2019s gas power boom and a consciousness reality check",
-    "link": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to conn",
-    "published": "2026-11-24T13:10:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Data centers are getting their own natural gas power plants",
-    "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-    "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid\u2014a wait that could last as long as a decade. Some developers aren\u2019t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power pla",
-    "published": "2026-11-24T11:00:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
-    "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. G",
-    "published": "2026-11-23T17:36:08+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
     "source": "ZDNet AI",
     "source_tier": 2,
     "title": "Disney+ and Hulu are 61% off for a year with this Black Friday deal \u2013 how to get it",
     "link": "https://www.zdnet.com/home-and-office/disney-plus-hulu-black-friday-deal-2026/",
     "summary": "Disney and Hulu\u2019s Black Friday deal just dropped, and you\u2019ll only pay $4.99 a month for 12 months for both streaming services.",
     "published": "2026-11-24T14:02:36+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Claude can ship code for you now \u2013 how to try it (if you dare)",
-    "link": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-    "summary": "Would you let a few Claude agents review and ship your code for you?",
-    "published": "2026-11-23T20:00:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "How to save your Google Nest app videos before the January shutdown",
-    "link": "https://www.zdnet.com/home-and-office/how-to-save-your-google-nest-app-videos-switch-to-google-home/",
-    "summary": "Google is retiring the Nest app in favor of the Google Home app. Here\u2019s how to transfer your data.",
-    "published": "2026-11-23T17:52:52+00:00",
     "first_seen": "2026-11-24T17:19:32.285998+00:00"
   },
   {
@@ -234,69 +72,6 @@
     "first_seen": "2026-11-24T17:19:32.285998+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-    "published": "2026-11-23T22:05:50+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-    "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-    "published": "2026-11-23T22:02:05+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-    "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-    "published": "2026-11-23T21:47:41+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-    "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-    "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
-    "published": "2026-11-23T21:25:42+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company\u2019s HQ",
-    "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-    "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-    "published": "2026-11-23T20:38:53+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google Search\u2019s AI Mode can now tap into Drive and Wallet for more personalized responses",
-    "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-    "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-    "published": "2026-11-23T19:14:46+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-    "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-    "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-    "published": "2026-11-23T18:12:22+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Tidal will start banning AI-generated music next month",
@@ -321,60 +96,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
     "summary": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by The Verge and posted on Threads, two of the Times' photography leaders",
     "published": "2026-11-24T16:09:23+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Trump engineered a risky comeback for Jensen Huang",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-    "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out,",
-    "published": "2026-11-23T22:25:12+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Welcome to elite impunity, Jensen Huang",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-    "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on what",
-    "published": "2026-11-23T22:09:26+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "AI data centers throw another wrench into chaotic UN climate talks",
-    "link": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-    "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic an",
-    "published": "2026-11-23T21:09:37+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Claude AI can review pull requests and ship fixes on its own now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-    "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review c",
-    "published": "2026-11-23T20:00:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "How Jensen Huang ended up as Nvidia CEO again",
-    "link": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-    "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs. Huang admitte",
-    "published": "2026-11-23T19:57:18+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Nothing\u2019s upcoming Ear Note is a pair of earbuds with AI transcription",
-    "link": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-    "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and d",
-    "published": "2026-11-23T19:04:52+00:00",
     "first_seen": "2026-11-24T17:19:32.285998+00:00"
   },
   {
@@ -4716,15 +4437,6 @@
     "first_seen": "2026-12-20T11:52:04.892940+00:00"
   },
   {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Power BI November 2026 Feature Summary",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
-    "summary": "If you haven\u2019t already, read\u00a0Arun Ulag\u2019s Ignite blog post to learn how Microsoft is bringing together databases, analytics, and intelligent applications across Azure and Microsoft Fabric.\n________________________________\nWelcome to the November 2026 Power BI feature summary!\u00a0We'r",
-    "published": "2026-11-23T20:38:13+00:00",
-    "first_seen": "2026-12-20T11:52:04.892940+00:00"
-  },
-  {
     "source": "TechCrunch AI",
     "source_tier": 2,
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
@@ -5425,5 +5137,59 @@
     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been red",
     "published": "2026-12-23T14:03:21+00:00",
     "first_seen": "2026-12-24T13:34:08.747472+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Fl",
+    "published": "2026-12-25T10:00:00+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "published": "2026-12-24T22:32:42+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "published": "2026-12-24T16:01:28+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "published": "2026-12-24T15:00:00+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning",
+    "published": "2026-12-25T12:00:00+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
+    "published": "2026-12-24T18:00:00+00:00",
+    "first_seen": "2026-12-25T13:24:55.173015+00:00"
   }
 ]

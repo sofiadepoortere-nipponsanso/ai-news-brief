@@ -1,146 +1,11 @@
 [
   {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Workspace outbound access protection for Power BI semantic models and interactive reports (Generally Available)",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Workspace-outbound-access-protection-for-Power-BI-semantic/ba-p/5435053",
-    "summary": "Workspace outbound access protection (OAP) is generally available for Power BI semantic models and interactive Power BI reports in Microsoft Fabric workspaces. With OAP, workspace admins can limit which data sources semantic models reach. They can also limit which semantic models",
-    "published": "2026-11-24T17:00:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
-    "published": "2026-11-24T15:15:16+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Disney+ and Hulu are 61% off for a year with this Black Friday deal \u2013 how to get it",
-    "link": "https://www.zdnet.com/home-and-office/disney-plus-hulu-black-friday-deal-2026/",
-    "summary": "Disney and Hulu\u2019s Black Friday deal just dropped, and you\u2019ll only pay $4.99 a month for 12 months for both streaming services.",
-    "published": "2026-11-24T14:02:36+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-    "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-    "published": "2026-11-24T17:00:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-    "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-    "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
-    "published": "2026-11-24T16:46:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-    "link": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-    "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-    "published": "2026-11-24T16:10:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-    "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-    "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-    "published": "2026-11-24T16:02:37+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race",
-    "link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-    "summary": "Amazon\u2019s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-    "published": "2026-11-24T15:51:07+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Tidal will start banning AI-generated music next month",
-    "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months af",
-    "published": "2026-11-24T17:17:09+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang deepfakes are the hot new AI slop",
-    "link": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-    "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from behind him, Alice Huang - the Chinese tec",
-    "published": "2026-11-24T16:30:00+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-    "summary": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI \"in ways that may not be apparent to users.\" In an email seen by The Verge and posted on Threads, two of the Times' photography leaders",
-    "published": "2026-11-24T16:09:23+00:00",
-    "first_seen": "2026-11-24T17:19:32.285998+00:00"
-  },
-  {
-    "source": "Power BI Blog",
-    "source_tier": 1,
-    "title": "Paginated reports in Power BI support outbound access protection (Preview)",
-    "link": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Paginated-reports-in-Power-BI-support-outbound-access-protection/ba-p/5435045",
-    "summary": "Paginated reports can combine data from Power BI semantic models and other data sources with external resources such as maps and images. Workspace admins can control which destinations the Power BI service can reach when it renders these reports.\nPaginated reports now support wor",
-    "published": "2026-11-24T18:00:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "The Download: AI swamping open records, and firefighting for permafrost",
     "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
     "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI is straining America\u2019s open records systems AI has intensified investors\u2019 interest in public records. Over the last few years, venture-back",
     "published": "2026-11-25T13:10:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "AI is straining America\u2019s open records systems",
-    "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer. During morning office hours at the town hall\u2014a wood-frame structure bu",
-    "published": "2026-11-25T10:00:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "I gave Gemini access to my Wallet, and it immediately started saving me money",
-    "link": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
-    "summary": "Gemini gave me a little tough love and told me what I needed to hear about my finances.",
-    "published": "2026-11-24T20:38:08+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "This hidden iOS 27 feature ensures you\u2019ll never sleep through an alarm again",
-    "link": "https://www.zdnet.com/tech/iphone-hidden-alarm-volume-ios-27/",
-    "summary": "Say goodbye to accidentally silencing your alarms.",
-    "published": "2026-11-24T18:54:41+00:00",
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
   },
   {
@@ -171,78 +36,6 @@
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to US industrial might \u2014 not a champion",
-    "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House\u2013backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the que",
-    "published": "2026-11-25T00:12:02+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-    "published": "2026-11-24T22:27:52+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he\u2019s in therapy",
-    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-    "published": "2026-11-24T21:48:27+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Even the best AI agents struggle with everyday life",
-    "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-    "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-    "published": "2026-11-24T21:33:29+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta\u2019s AI agent.",
-    "published": "2026-11-24T21:32:38+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-    "published": "2026-11-24T21:19:52+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "summary": "Anthropic\u2019s post-IPO slump could put pressure on AI startup valuations.",
-    "published": "2026-11-24T18:30:42+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-    "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-    "published": "2026-11-24T18:02:59+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Nothing offers a full look at its AI earbuds and charging case",
@@ -268,33 +61,6 @@
     "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding commu",
     "published": "2026-11-25T13:00:00+00:00",
     "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
-    "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Time",
-    "published": "2026-11-24T20:02:03+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-    "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-    "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that th",
-    "published": "2026-11-24T18:15:00+00:00",
-    "first_seen": "2026-11-25T16:59:12.597841+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-    "summary": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security\nAnonymous (not verified)\nWed, 11/25/2026 - 08:52\n\n\n\n  \n        \n              \n                                The European Commission today proposed the Qua",
-    "published": "2026-11-25T07:52:00+00:00",
-    "first_seen": "2026-11-26T16:40:21.864761+00:00"
   },
   {
     "source": "MIT Technology Review",
@@ -5191,5 +4957,14 @@
     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
     "published": "2026-12-24T18:00:00+00:00",
     "first_seen": "2026-12-25T13:24:55.173015+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "published": "2026-12-25T23:25:29+00:00",
+    "first_seen": "2026-12-26T12:43:19.177518+00:00"
   }
 ]

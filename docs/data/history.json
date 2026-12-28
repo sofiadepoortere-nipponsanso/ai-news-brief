@@ -1,68 +1,5 @@
 [
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: Better bionic hands and AI\u2019s natural-gas boom",
-    "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The next generation of bionic hands is here\u2014and they can feel Avi Davidson lost his left hand as a teenager. Since then, he\u2019s cycled through a",
-    "published": "2026-11-26T13:10:00+00:00",
-    "first_seen": "2026-11-26T16:40:21.864761+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "published": "2026-11-26T16:00:00+00:00",
-    "first_seen": "2026-11-26T16:40:21.864761+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world\u2019s brightest young scientists, en",
-    "published": "2026-11-27T13:00:00+00:00",
-    "first_seen": "2026-11-27T16:25:50.699284+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    "summary": "Every year, the editors at MIT Technology Review select 35 of the world\u2019s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.\u00a0 We\u2019re on the hunt for re",
-    "published": "2026-11-27T10:48:47+00:00",
-    "first_seen": "2026-11-27T16:25:50.699284+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "summary": "Over the last few weeks, I\u2019ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a tra",
-    "published": "2026-11-27T10:00:00+00:00",
-    "first_seen": "2026-11-27T16:25:50.699284+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "published": "2026-11-26T20:03:54+00:00",
-    "first_seen": "2026-11-27T16:25:50.699284+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Android\u2019s DIY widgets are a bit of vibe-coding fun",
-    "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [\u2026]",
-    "published": "2026-11-27T14:00:00+00:00",
-    "first_seen": "2026-11-27T16:25:50.699284+00:00"
-  },
-  {
     "source": "ZDNet AI",
     "source_tier": 2,
     "title": "I found a DualSense deal that knocks 28% off this wireless PlayStation controller",
@@ -4795,5 +4732,86 @@
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "published": "2026-12-26T18:25:12+00:00",
     "first_seen": "2026-12-27T12:55:09.741971+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "This invisible light could make indoor air safer",
+    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or\u2014if new disease-zapping lamps catch on\u2014a beam of invisible ",
+    "published": "2026-12-28T10:00:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "What\u2019s next in space for 2027",
+    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which",
+    "published": "2026-12-28T10:00:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+    "published": "2026-12-27T22:15:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "published": "2026-12-27T19:32:22+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region.",
+    "published": "2026-12-27T17:00:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious",
+    "published": "2026-12-28T15:13:10+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "I\u2019m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is ne",
+    "published": "2026-12-28T13:00:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being award",
+    "published": "2026-12-28T12:30:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "The AI race to where?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing",
+    "published": "2026-12-28T12:00:00+00:00",
+    "first_seen": "2026-12-28T15:59:55.329359+00:00"
   }
 ]

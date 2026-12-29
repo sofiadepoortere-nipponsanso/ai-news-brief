@@ -2,24 +2,6 @@
   {
     "source": "ZDNet AI",
     "source_tier": 2,
-    "title": "I found a DualSense deal that knocks 28% off this wireless PlayStation controller",
-    "link": "https://www.zdnet.com/home-and-office/playstation-5-dualsense-controller-black-friday-deal/",
-    "summary": "The basic white variant is down to a record-low $54 for Black Friday, with plenty of other colors also on sale.",
-    "published": "2026-11-28T01:12:07+00:00",
-    "first_seen": "2026-11-28T15:18:33.664450+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
-    "published": "2026-11-28T14:00:00+00:00",
-    "first_seen": "2026-11-28T15:18:33.664450+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
     "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
     "link": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
     "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
@@ -4813,5 +4795,95 @@
     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing",
     "published": "2026-12-28T12:00:00+00:00",
     "first_seen": "2026-12-28T15:59:55.329359+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "How will we know when we\u2019ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "summary": "MIT Technology Review Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars\u2019s Chryse Pl",
+    "published": "2026-12-29T10:00:00+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed",
+    "published": "2026-12-29T10:00:00+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Your Android phone\u2019s USB-C port is surprisingly handy: 7 clever ways to use it",
+    "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+    "summary": "The \u2018U\u2019 in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device\u2019s port.",
+    "published": "2026-12-28T16:59:42+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "published": "2026-12-28T22:30:28+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+    "published": "2026-12-28T21:27:00+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "published": "2026-12-28T20:33:01+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warr",
+    "published": "2026-12-29T13:57:14+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's o",
+    "published": "2026-12-29T13:00:00+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "A guide to Congress\u2019 big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears ",
+    "published": "2026-12-29T13:00:00+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese devel",
+    "published": "2026-12-29T11:11:29+00:00",
+    "first_seen": "2026-12-29T14:47:47.798119+00:00"
   }
 ]

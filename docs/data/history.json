@@ -1,23 +1,5 @@
 [
   {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
-    "link": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
-    "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
-    "published": "2026-11-29T15:00:00+00:00",
-    "first_seen": "2026-11-29T15:20:42.781436+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-    "summary": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation\nAnonymous (not verified)\nMon, 11/30/2026 - 09:11\n\n\n\n  \n        \n              \n                                The European Commission secured commitments ",
-    "published": "2026-11-30T08:11:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "AI has helped crack the No. 1 problem in math. What now?",
@@ -36,33 +18,6 @@
     "first_seen": "2026-11-30T18:50:19.761658+00:00"
   },
   {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy",
-    "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out",
-    "published": "2026-11-30T13:10:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split",
-    "published": "2026-11-30T13:00:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "AI learns from us. How can we learn from AI?",
-    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "summary": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on Dec",
-    "published": "2026-11-30T10:00:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
     "source": "ZDNet AI",
     "source_tier": 2,
     "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag \u2013 but the iPhone misses out",
@@ -78,15 +33,6 @@
     "link": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
     "summary": "Google has a radical new vision for Search and it\u2019ll look nothing like you\u2019re used to.",
     "published": "2026-11-30T17:28:29+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Linus Torvalds loses it over a 41,000-line Linux kernel \u2018fix\u2019 \u2013 then merges it anyway",
-    "link": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
-    "summary": "\u2018Tell your AI companion to get its act together,\u2019 Linus Torvalds snarled at an experienced maintainer. Here\u2019s what happened.",
-    "published": "2026-11-30T12:23:44+00:00",
     "first_seen": "2026-11-30T18:50:19.761658+00:00"
   },
   {
@@ -162,42 +108,6 @@
     "first_seen": "2026-11-30T18:50:19.761658+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-    "published": "2026-11-30T13:47:50+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "published": "2026-11-29T21:54:57+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
-    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-    "published": "2026-11-29T21:29:31+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "published": "2026-11-29T15:36:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
@@ -222,24 +132,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
     "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, ",
     "published": "2026-11-30T15:03:11+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specificall",
-    "published": "2026-11-30T13:14:30+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different Hou",
-    "published": "2026-11-29T21:43:48+00:00",
     "first_seen": "2026-11-30T18:50:19.761658+00:00"
   },
   {
@@ -3960,15 +3852,6 @@
     "first_seen": "2026-12-20T11:52:04.892940+00:00"
   },
   {
-    "source": "Import AI",
-    "source_tier": 3,
-    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-    "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-    "summary": "What else reaches back in time besides AI?",
-    "published": "2026-11-30T13:31:36+00:00",
-    "first_seen": "2026-12-20T11:52:04.892940+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "source_tier": 2,
     "title": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
@@ -4984,5 +4867,86 @@
     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, ",
     "published": "2026-12-29T22:44:41+00:00",
     "first_seen": "2026-12-30T13:55:39.240638+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "How Copenhagen charts a path forward for clean shipping",
+    "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations\u2019 efforts to mitigate warming. But international transport\u2014including shipping\u2014is one of the Scandinavian nation\u2019s largest industries, and it\u2019s a notoriously dirty sector, accou",
+    "published": "2026-12-31T10:00:00+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "How to use your Android phone one-handed: 6 settings that make it easier",
+    "link": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+    "summary": "Whether it\u2019s out of convenience or necessity, using your phone one-handed is easier than ever. Here\u2019s how to set up your device.",
+    "published": "2026-12-30T22:00:14+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "This 100MB Linux distro is incredibly lightweight and fast \u2013 even on old PCs",
+    "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+    "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
+    "published": "2026-12-30T19:00:03+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "7 underrated Pixel features I swear by \u2013 after a decade with Google\u2019s phones",
+    "link": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+    "summary": "While the latest phones are chock full of cool tricks, many of these features have trickled down to older models, too.",
+    "published": "2026-12-30T16:26:12+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "The best headphones we tested in 2026 aren\u2019t from Sony or Bose",
+    "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+    "summary": "From innovative ear cushions to easily replaceable batteries, two pairs of headphones stood out from the dozens we tested this year.",
+    "published": "2026-12-30T15:29:43+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "Got a new Oura Ring? 7 exceptional features I\u2019d start using \u2013 from day one",
+    "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+    "summary": "Spot illness, beat jet lag, track nutrition \u2013 there\u2019s way more to the Oura Ring than sleep-tracking.",
+    "published": "2026-12-30T15:00:13+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "published": "2026-12-30T15:27:00+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "2026\u2019s biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion p",
+    "published": "2026-12-31T12:00:00+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the inciden",
+    "published": "2026-12-30T14:28:47+00:00",
+    "first_seen": "2026-12-31T14:10:03.338055+00:00"
   }
 ]

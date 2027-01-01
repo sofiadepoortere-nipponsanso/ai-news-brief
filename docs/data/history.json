@@ -2,181 +2,10 @@
   {
     "source": "MIT Technology Review",
     "source_tier": 2,
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields ",
-    "published": "2026-11-30T18:19:07+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
-    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "summary": "MIT Technology Review\u00a0Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next.\u00a0You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori",
-    "published": "2026-11-30T16:40:30+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag \u2013 but the iPhone misses out",
-    "link": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
-    "summary": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
-    "published": "2026-11-30T17:38:37+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Google Search may become the world\u2019s first mainstream AI agent in 2027",
-    "link": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
-    "summary": "Google has a radical new vision for Search and it\u2019ll look nothing like you\u2019re used to.",
-    "published": "2026-11-30T17:28:29+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
-    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "published": "2026-11-30T17:00:00+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google backtracks on controversial AI training policy",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "published": "2026-11-30T16:44:41+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "published": "2026-11-30T16:15:45+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "published": "2026-11-30T15:59:45+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "published": "2026-11-30T15:45:19+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "published": "2026-11-30T15:05:53+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "published": "2026-11-30T14:23:06+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "published": "2026-11-30T14:11:43+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
-    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri",
-    "published": "2026-11-30T15:15:41+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed ",
-    "published": "2026-11-30T15:10:04+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, ",
-    "published": "2026-11-30T15:03:11+00:00",
-    "first_seen": "2026-11-30T18:50:19.761658+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
     "title": "Building the next cognitive network",
     "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambigu",
     "published": "2026-12-01T15:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: AI\u2019s impacts on cryptography and medicine",
-    "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in c",
-    "published": "2026-12-01T13:10:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Securing the enterprise with AI detection and response",
-    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
-    "published": "2026-12-01T13:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
-    "published": "2026-12-01T12:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
-    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.\u00a0 The news, which comes after days of speculation among AI and security researchers about a \u201cbombshe",
-    "published": "2026-12-01T10:25:16+00:00",
     "first_seen": "2026-12-02T01:49:39.741237+00:00"
   },
   {
@@ -222,33 +51,6 @@
     "link": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
     "summary": "For years, I used cloud-based password managers like Bitwarden, 1Password, and LastPass. With my new LAN-based option, I feel more secure and in control.",
     "published": "2026-12-01T16:08:45+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Google\u2019s new \u2018Favorites\u2019 lets you control your Search, News, and Discover sources",
-    "link": "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/",
-    "summary": "Any website you tag as a favorite will appear across all Google AI search features as well as in Top Stories and your Discover feed.",
-    "published": "2026-12-01T14:39:28+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Amazon\u2019s Microsoft Office rival lets AI edit alongside you \u2013 with its own cursor",
-    "link": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
-    "summary": "AWS Quick brings Amazon\u2019s AI ambitions into documents, spreadsheets, and presentations.",
-    "published": "2026-11-30T19:43:38+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Dunkin\u2019 is giving away 1 million free coffees \u2013 how to get yours",
-    "link": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
-    "summary": "Need a pick-me-up after the holiday? Dunkin\u2019 is giving away 1 million free coffees today via social media.",
-    "published": "2026-11-30T19:07:21+00:00",
     "first_seen": "2026-12-02T01:49:39.741237+00:00"
   },
   {
@@ -360,51 +162,6 @@
     "first_seen": "2026-12-02T01:49:39.741237+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-    "published": "2026-12-01T14:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
-    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "published": "2026-12-01T08:30:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "published": "2026-12-01T08:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
-    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "published": "2026-11-30T21:17:40+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "published": "2026-11-30T20:09:28+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
@@ -447,42 +204,6 @@
     "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
     "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, buil",
     "published": "2026-12-01T14:55:32+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-    "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-    "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in ",
-    "published": "2026-12-01T11:48:41+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT,",
-    "published": "2026-11-30T23:06:28+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "The College Board says SAT test taker data was breached with help from AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"so",
-    "published": "2026-11-30T20:32:52+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hi",
-    "published": "2026-11-30T19:14:07+00:00",
     "first_seen": "2026-12-02T01:49:39.741237+00:00"
   },
   {
@@ -4948,5 +4669,50 @@
     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the inciden",
     "published": "2026-12-30T14:28:47+00:00",
     "first_seen": "2026-12-31T14:10:03.338055+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "source_tier": 2,
+    "title": "Until breathing feels good",
+    "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "summary": "\u201cPotential homicide on a farm,\u201d Huxley says from the wallscreen. \u201cThree suspects, all of them still on site. Come on, Cu. The fresh air will do you good.\u201d He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. ",
+    "published": "2027-01-01T10:00:00+00:00",
+    "first_seen": "2027-01-01T14:45:31.218604+00:00"
+  },
+  {
+    "source": "ZDNet AI",
+    "source_tier": 2,
+    "title": "New York\u2019s AI safety law takes effect on Jan. 1 \u2013 with $3M fines for repeat violators",
+    "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+    "summary": "The RAISE Act is similar to California\u2019s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+    "published": "2026-12-31T18:05:08+00:00",
+    "first_seen": "2027-01-01T14:45:31.218604+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "published": "2026-12-31T19:27:58+00:00",
+    "first_seen": "2027-01-01T14:45:31.218604+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "published": "2026-12-31T18:30:00+00:00",
+    "first_seen": "2027-01-01T14:45:31.218604+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
+    "published": "2027-01-01T13:00:00+00:00",
+    "first_seen": "2027-01-01T14:45:31.218604+00:00"
   }
 ]

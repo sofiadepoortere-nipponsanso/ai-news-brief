@@ -2,253 +2,10 @@
   {
     "source": "MIT Technology Review",
     "source_tier": 2,
-    "title": "Building the next cognitive network",
-    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambigu",
-    "published": "2026-12-01T15:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Pop!_OS just became my favorite OS, hands down \u2013 here\u2019s why",
-    "link": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
-    "summary": "Every Linux fan (and computer user) should give this a try to see how an operating system should be.",
-    "published": "2026-12-02T01:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "YouTube Recap is back, and goes all the way to 2020 \u2013 how to see yours",
-    "link": "https://www.zdnet.com/tech/youtube-recap-2026/",
-    "summary": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
-    "published": "2026-12-01T21:19:30+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
-    "link": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
-    "summary": "These two watches displaced Garmin in this year\u2019s report.",
-    "published": "2026-12-01T18:41:56+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "How Google\u2019s CellGemma model could improve cancer research \u2013 and AI\u2019s reputation",
-    "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
-    "summary": "Open-weight AI that advances science may land better in a rough PR environment for Big Tech.",
-    "published": "2026-12-01T17:00:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
-    "link": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
-    "summary": "For years, I used cloud-based password managers like Bitwarden, 1Password, and LastPass. With my new LAN-based option, I feel more secure and in control.",
-    "published": "2026-12-01T16:08:45+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "published": "2026-12-01T23:45:58+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "published": "2026-12-01T23:25:16+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "published": "2026-12-01T21:31:12+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "published": "2026-12-01T21:21:29+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "There\u2019s a lot of open-source robotics data all of a sudden",
-    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "published": "2026-12-01T20:50:04+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "published": "2026-12-01T20:16:23+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Meta\u2019s Muse Charm is officially on sale",
-    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "published": "2026-12-01T20:11:18+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "published": "2026-12-01T18:59:25+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "published": "2026-12-01T17:45:00+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "US judge admonishes lawyer who \u2018almost entirely depended\u2019 on real-time AI use in court",
-    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "published": "2026-12-01T17:15:52+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "summary": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-    "published": "2026-12-01T16:01:24+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-    "published": "2026-12-01T15:10:22+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital",
-    "published": "2026-12-01T21:07:43+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wan",
-    "published": "2026-12-01T20:45:10+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Muse Charm launches this week, and it\u2019s going on sale today",
-    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-    "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-foc",
-    "published": "2026-12-01T17:34:13+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Read Jensen Huang\u2019s opening remarks to Congress: \u2018I made serious mistakes\u2019",
-    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns po",
-    "published": "2026-12-01T15:21:28+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, buil",
-    "published": "2026-12-01T14:55:32+00:00",
-    "first_seen": "2026-12-02T01:49:39.741237+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "EU ban on AI \u2018nudification' apps starts to apply",
-    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-    "summary": "EU ban on AI \u2018nudification' apps starts to apply\nAnonymous (not verified)\nWed, 12/02/2026 - 09:58\n\n\n\n  \n        \n              \n                                Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually ex",
-    "published": "2026-12-02T08:58:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "European Commission Digital Strategy",
-    "source_tier": 1,
-    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-    "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-    "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material\nAnonymous (not verified)\nWed, 12/02/2026 - 02:00\n\n\n\n  \n        \n              \n                              \n      \n      \u00a0\n   ",
-    "published": "2026-12-02T01:00:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
     "title": "How renewables can work together for cheaper power",
     "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
     "summary": "A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly, Thelma and Louise, and\u2014of course\u2014wind and solar power. Famously, the sun doesn\u2019t always shine and the wind doesn\u2019t always blow, so these k",
     "published": "2026-12-02T17:01:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals",
-    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-    "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia\u2019s chips were being diverted to ",
-    "published": "2026-12-02T13:10:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "source_tier": 2,
-    "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
-    "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-    "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
-    "published": "2026-12-02T10:00:00+00:00",
     "first_seen": "2026-12-03T06:45:29.748581+00:00"
   },
   {
@@ -285,15 +42,6 @@
     "link": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
     "summary": "Reports say Apple\u2019s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
     "published": "2026-12-02T17:35:50+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "ZDNet AI",
-    "source_tier": 2,
-    "title": "Proton\u2019s new free password manager lets small businesses share logins \u2013 easily and securely",
-    "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
-    "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message \u2013 for free.",
-    "published": "2026-12-02T11:00:00+00:00",
     "first_seen": "2026-12-03T06:45:29.748581+00:00"
   },
   {
@@ -369,33 +117,6 @@
     "first_seen": "2026-12-03T06:45:29.748581+00:00"
   },
   {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "published": "2026-12-02T13:01:50+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Motional goes driverless in Las Vegas",
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "published": "2026-12-02T13:00:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "TechCrunch AI",
-    "source_tier": 2,
-    "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-    "published": "2026-12-02T13:00:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
     "source": "The Verge AI",
     "source_tier": 2,
     "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
@@ -420,33 +141,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
     "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Ent",
     "published": "2026-12-02T14:30:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites a",
-    "published": "2026-12-02T12:27:57+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Will Congress hunt Jensen Huang for sport?",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-    "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvi",
-    "published": "2026-12-02T12:00:00+00:00",
-    "first_seen": "2026-12-03T06:45:29.748581+00:00"
-  },
-  {
-    "source": "The Verge AI",
-    "source_tier": 2,
-    "title": "Google will allow you to opt out of AI training without losing your search history",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
-    "published": "2026-12-01T22:15:33+00:00",
     "first_seen": "2026-12-03T06:45:29.748581+00:00"
   },
   {
@@ -4714,5 +4408,32 @@
     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
     "published": "2027-01-01T13:00:00+00:00",
     "first_seen": "2027-01-01T14:45:31.218604+00:00"
+  },
+  {
+    "source": "TechCrunch AI",
+    "source_tier": 2,
+    "title": "How to regain control of your feed if you\u2019re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "published": "2027-01-01T18:00:00+00:00",
+    "first_seen": "2027-01-02T13:20:04.913869+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
+    "published": "2027-01-01T21:08:31+00:00",
+    "first_seen": "2027-01-02T13:20:04.913869+00:00"
+  },
+  {
+    "source": "The Verge AI",
+    "source_tier": 2,
+    "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported ea",
+    "published": "2027-01-01T16:56:47+00:00",
+    "first_seen": "2027-01-02T13:20:04.913869+00:00"
   }
 ]
